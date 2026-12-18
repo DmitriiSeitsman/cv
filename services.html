@@ -307,7 +307,7 @@
         </section>
       </section>
     </main>
-    <footer id="footer"></footer>
+    {% include footer.html %}
     <script src="/assets/scripts.js?v={{ site.time | date: '%s' }}"></script>
     <script>
       document.addEventListener("langchange", ({ detail: { lang } }) => {
