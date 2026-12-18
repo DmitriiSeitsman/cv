@@ -154,6 +154,11 @@ function wireLangButtons() {
 }
 
 // ————— безопасная загрузка header —————
+// Capture the build ID while scripts.js is executing. currentScript is null on DOMContentLoaded.
+const headerURL = new URL("/header.html", location.origin);
+const buildID = new URL(document.currentScript.src).searchParams.get("v");
+if (buildID) headerURL.searchParams.set("v", buildID);
+
 async function ensureHeaderLoaded() {
   if (document.querySelector("header.site-header")) return;
 
@@ -161,7 +166,7 @@ async function ensureHeaderLoaded() {
   document.body.insertBefore(host, document.body.firstChild);
 
   try {
-    const res = await fetch("/header.html", { cache: "no-store" });
+    const res = await fetch(headerURL, { cache: "no-store" });
 
     // GitHub Pages иногда отдаёт "opaque" (без .ok)
     if (!res.ok && res.type !== "opaque") {

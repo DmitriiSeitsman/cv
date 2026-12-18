@@ -1,3 +1,5 @@
+---
+---
 <!DOCTYPE html>
 <html lang="ru">
 <head>
@@ -9,7 +11,7 @@
   <meta name="author" content="Dmitrii Seitsman" />
   <meta name="robots" content="index, follow" />
   <meta name="theme-color" content="#0E0E0F" />
-  <script src="theme-init.js"></script>
+  <script src="theme-init.js?v={{ site.time | date: '%s' }}"></script>
   <link rel="alternate" href="https://seitsman.com/contacts.html" hreflang="ru" />
   <link rel="alternate" href="https://seitsman.com/contacts.html" hreflang="en" />
   <link rel="alternate" href="https://seitsman.com/contacts.html" hreflang="x-default" />
@@ -27,7 +29,7 @@
   <meta name="twitter:image" content="https://seitsman.com/images/preview.png" />
   <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32.png" />
   <link rel="apple-touch-icon" href="/images/apple-touch-icon.png" />
-  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="style.css?v={{ site.time | date: '%s' }}" />
   <style>
     /* === Контейнер секции (в едином стиле со страницами) === */
     .contact-section {
@@ -157,7 +159,7 @@
 
   <footer id="footer">© 2025 Дмитрий Сейцман. Сайт создан на чистом HTML, JS и немного нейросетей.</footer>
 
-  <script src="scripts.js"></script>
+  <script src="scripts.js?v={{ site.time | date: '%s' }}"></script>
   <script>
     const pageLang = {
       ru: {
