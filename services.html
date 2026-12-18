@@ -1,318 +1,338 @@
 ---
 ---
-<!DOCTYPE html>
+
+<!doctype html>
 <html lang="ru">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Заказать сайт или iOS-приложение — цены | Dmitrii Seitsman</title>
-  <meta name="description" content="Хотите заказать сайт или сделать iOS-приложение? Разработка сайтов на React/TypeScript и мобильных приложений на Swift с прозрачными ценами. Дмитрий Сейцман — iOS & Web Developer." />
-  <meta name="keywords" content="заказать сайт, сделать сайт, заказать разработку сайта, сколько стоит сайт, стоимость сайта, заказать iOS приложение, iOS разработчик, веб-разработчик, Swift разработчик, React разработчик, разработка iOS приложений, разработка сайтов, SwiftUI, UIKit, React, TypeScript" />
-  <meta name="author" content="Dmitrii Seitsman" />
-  <meta name="robots" content="index, follow" />
-  <meta name="theme-color" content="#0E0E0F" />
-  <script src="/assets/theme-init.js?v={{ site.time | date: '%s' }}"></script>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Заказать сайт или iOS-приложение | Дмитрий Сейцман</title>
+    <meta
+      name="description"
+      content="Хотите заказать сайт или сделать iOS-приложение? Разработка сайтов на React/TypeScript и мобильных приложений на Swift. Дмитрий Сейцман — iOS & Web Developer."
+    />
+    <meta
+      name="keywords"
+      content="заказать сайт, сделать сайт, заказать разработку сайта, заказать iOS приложение, iOS разработчик, веб-разработчик, Swift разработчик, React разработчик, разработка iOS приложений, разработка сайтов, SwiftUI, UIKit, React, TypeScript"
+    />
+    <meta name="author" content="Dmitrii Seitsman" />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#0E0E0F" />
+    <script src="/assets/theme-init.js?v={{ site.time | date: '%s' }}"></script>
 
-  <!-- 🌍 alternate & canonical (обе на одну страницу, т.к. локализация JS-ом) -->
-  <link rel="alternate" hreflang="ru" href="https://seitsman.com/services.html" />
-  <link rel="alternate" hreflang="en" href="https://seitsman.com/services.html" />
-  <link rel="alternate" hreflang="x-default" href="https://seitsman.com/services.html" />
-  <link rel="canonical" href="https://seitsman.com/services.html" />
+    <!-- 🌍 alternate & canonical (обе на одну страницу, т.к. локализация JS-ом) -->
+    <link
+      rel="alternate"
+      hreflang="ru"
+      href="https://seitsman.com/services.html"
+    />
+    <link
+      rel="alternate"
+      hreflang="en"
+      href="https://seitsman.com/services.html"
+    />
+    <link
+      rel="alternate"
+      hreflang="x-default"
+      href="https://seitsman.com/services.html"
+    />
+    <link rel="canonical" href="https://seitsman.com/services.html" />
 
-  <!-- 🧩 Open Graph -->
-  <meta property="og:locale" content="ru_RU" />
-  <meta property="og:title" content="Заказать сайт или iOS-приложение — Dmitrii Seitsman" />
-  <meta property="og:description" content="Закажите сайт под ключ на React/TypeScript или iOS-приложение на Swift: от экрана/страницы до полного цикла продукта и публикации." />
-  <meta property="og:image" content="https://seitsman.com/images/preview.png" />
-  <meta property="og:url" content="https://seitsman.com/services.html" />
-  <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="Dmitrii Seitsman Portfolio" />
+    <!-- 🧩 Open Graph -->
+    <meta property="og:locale" content="ru_RU" />
+    <meta
+      property="og:title"
+      content="Заказать сайт или iOS-приложение — Dmitrii Seitsman"
+    />
+    <meta
+      property="og:description"
+      content="Закажите сайт под ключ на React/TypeScript или iOS-приложение на Swift: от экрана/страницы до полного цикла продукта и публикации."
+    />
+    <meta
+      property="og:image"
+      content="https://seitsman.com/images/preview.png"
+    />
+    <meta property="og:url" content="https://seitsman.com/services.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Dmitrii Seitsman Portfolio" />
 
-  <!-- 🐦 Twitter Card -->
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Order a Website or iOS App — Dmitrii Seitsman" />
-  <meta name="twitter:description" content="Order a website built with React/TypeScript or an iOS app built with Swift — architecture, UI implementation, API integration, and release." />
-  <meta name="twitter:image" content="https://seitsman.com/images/preview.png" />
+    <!-- 🐦 Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Order a Website or iOS App — Dmitrii Seitsman"
+    />
+    <meta
+      name="twitter:description"
+      content="Order a website built with React/TypeScript or an iOS app built with Swift — architecture, UI implementation, API integration, and release."
+    />
+    <meta
+      name="twitter:image"
+      content="https://seitsman.com/images/preview.png"
+    />
 
-  <!-- 💡 JSON-LD -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Service",
-    "serviceType": "iOS App Development",
-    "provider": {
-      "@type": "Person",
-      "name": "Dmitrii Seitsman",
-      "url": "https://seitsman.com",
-      "sameAs": [
-        "https://github.com/DmitriiSeitsman",
-        "https://t.me/dseitsman"
-      ]
-    },
-    "inLanguage": ["ru", "en"],
-    "areaServed": "Worldwide",
-    "description": "Разработка iOS-приложений на Swift, SwiftUI и UIKit. Full-cycle mobile development.",
-    "offers": [
-      { "@type": "Offer", "name": "UI layout", "price": "5000", "priceCurrency": "RUB" },
-      { "@type": "Offer", "name": "Screen with logic", "price": "10000", "priceCurrency": "RUB" },
-      { "@type": "Offer", "name": "Screen with networking", "price": "15000", "priceCurrency": "RUB" },
-      { "@type": "Offer", "name": "Full app by design", "price": "40000", "priceCurrency": "RUB" }
-    ]
-  }
-  </script>
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Service",
-    "serviceType": "Web Development",
-    "provider": {
-      "@type": "Person",
-      "name": "Dmitrii Seitsman",
-      "url": "https://seitsman.com",
-      "sameAs": [
-        "https://github.com/DmitriiSeitsman",
-        "https://t.me/dseitsman"
-      ]
-    },
-    "inLanguage": ["ru", "en"],
-    "areaServed": "Worldwide",
-    "description": "Закажите сайт или веб-приложение на React и TypeScript — full-cycle web development, включая бэкенд.",
-    "offers": [
-      { "@type": "Offer", "name": "Page layout", "price": "8000", "priceCurrency": "RUB" },
-      { "@type": "Offer", "name": "Page with logic", "price": "15000", "priceCurrency": "RUB" },
-      { "@type": "Offer", "name": "Page with backend", "price": "30000", "priceCurrency": "RUB" },
-      { "@type": "Offer", "name": "Full website by design", "price": "60000", "priceCurrency": "RUB" }
-    ]
-  }
-  </script>
-
-  <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32.png" />
-  <link rel="apple-touch-icon" href="/images/apple-touch-icon.png" />
-  <link rel="stylesheet" href="/assets/style.css?v={{ site.time | date: '%s' }}" />
-
-
-</head>
-
-<body>
-  <main>
-    <section class="services-wrap">
-      <div class="role" data-en="Services & pricing">Услуги и цены</div>
-      <h1 id="services-title">Разработка под ключ</h1>
-      <p id="services-subtitle">
-        Хотите заказать сайт или сделать iOS-приложение? Разрабатываю оба направления — как весь продукт целиком, так и отдельные экраны/страницы.<br>
-        Работаю по готовым макетам из Figma или аналогичных инструментов.
-      </p>
-
-      <div class="services-tabs" role="group" aria-label="Направление">
-        <button class="services-tab is-active" type="button" data-service-tab="ios" id="stab-ios">iOS</button>
-        <button class="services-tab" type="button" data-service-tab="web" id="stab-web">Web</button>
-      </div>
-
-      <div class="services-table-wrap is-active" id="wrap-ios">
-        <table id="services-table-ios">
-          <thead>
-            <tr>
-              <th id="th-ios-service">Услуга</th>
-              <th id="th-ios-desc">Описание</th>
-              <th id="th-ios-price">Цена (₽ / $)</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td id="ios1-name" data-label="Услуга"><strong>Верстка экрана (UI)</strong></td>
-              <td id="ios1-desc" data-label="Описание">Разработка интерфейса по макету без бизнес-логики</td>
-              <td id="ios1-price" data-label="Цена (₽ / $)">5 000 – 10 000 ₽ / ≈ 60 $</td>
-            </tr>
-            <tr>
-              <td id="ios2-name" data-label="Услуга"><strong>Экран с логикой</strong></td>
-              <td id="ios2-desc" data-label="Описание">Интерфейс + бизнес-логика (навигация, обработка действий)</td>
-              <td id="ios2-price" data-label="Цена (₽ / $)">10 000 – 15 000 ₽ / ≈ 100 – 160 $</td>
-            </tr>
-            <tr>
-              <td id="ios3-name" data-label="Услуга"><strong>Экран с логикой и сетью</strong></td>
-              <td id="ios3-desc" data-label="Описание">Добавляется работа с API или локальным хранилищем (SwiftData, Core Data)</td>
-              <td id="ios3-price" data-label="Цена (₽ / $)">от 15 000 ₽ / от 160 $</td>
-            </tr>
-            <tr>
-              <td id="ios4-name" data-label="Услуга"><strong>Приложение под ключ по макету</strong></td>
-              <td id="ios4-desc" data-label="Описание">Полная разработка по дизайну: верстка, логика, сеть, публикация</td>
-              <td id="ios4-price" data-label="Цена (₽ / $)">от 40 000 ₽ / от 500 $</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-
-      <div class="services-table-wrap" id="wrap-web">
-        <p class="web-order-note" id="web-order-note">Закажите сайт под ключ — от простого лендинга до сайта с бэкендом, базой данных и деплоем на домен.</p>
-        <table id="services-table-web">
-          <thead>
-            <tr>
-              <th id="th-web-service">Услуга</th>
-              <th id="th-web-desc">Описание</th>
-              <th id="th-web-price">Цена (₽ / $)</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td id="web1-name" data-label="Услуга"><strong>Вёрстка страницы</strong></td>
-              <td id="web1-desc" data-label="Описание">Адаптивная вёрстка по макету без логики (лендинг, одностраничник)</td>
-              <td id="web1-price" data-label="Цена (₽ / $)">8 000 – 15 000 ₽ / ≈ 90 – 160 $</td>
-            </tr>
-            <tr>
-              <td id="web2-name" data-label="Услуга"><strong>Страница с логикой</strong></td>
-              <td id="web2-desc" data-label="Описание">Вёрстка + интерактив: формы, валидация, состояние на клиенте</td>
-              <td id="web2-price" data-label="Цена (₽ / $)">15 000 – 25 000 ₽ / ≈ 160 – 260 $</td>
-            </tr>
-            <tr>
-              <td id="web3-name" data-label="Услуга"><strong>Страница с бэкендом</strong></td>
-              <td id="web3-desc" data-label="Описание">Добавляется API, база данных, авторизация</td>
-              <td id="web3-price" data-label="Цена (₽ / $)">от 30 000 ₽ / от 300 $</td>
-            </tr>
-            <tr>
-              <td id="web4-name" data-label="Услуга"><strong>Сайт под ключ по макету</strong></td>
-              <td id="web4-desc" data-label="Описание">Полная разработка: фронтенд, бэкенд, деплой на домен</td>
-              <td id="web4-price" data-label="Цена (₽ / $)">от 60 000 ₽ / от 600 $</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-
-      <p class="note" id="note">
-        Стоимость зависит от сложности, количества экранов/страниц и наличия бэкенда.<br>
-        Сроки и детали обсуждаются индивидуально.
-      </p>
-    <a href="contacts.html" class="go"><span data-en="Discuss a project">Обсудить проект</span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
-    </section>
-  </main>
-
-  <footer id="footer"></footer>
-
-  <script src="/assets/scripts.js?v={{ site.time | date: '%s' }}"></script>
-  <script>
-    // Двухъязычный словарь
-    const pageLang = {
-      ru: {
-        title: "Услуги и цены — Дмитрий Сейцман",
-        servicesTitle: "Разработка под ключ",
-        servicesSubtitle: "Хотите заказать сайт или сделать iOS-приложение? Разрабатываю оба направления — как целиком, так и отдельные экраны/страницы. Работаю по готовым макетам (Figma или аналогичные).",
-        tabs: { ios: "iOS", web: "Web" },
-        headersIos: ["Услуга", "Описание", "Цена (₽ / $)"],
-        headersWeb: ["Услуга", "Описание", "Цена (₽ / $)"],
-        note: "Стоимость зависит от сложности, количества экранов/страниц и наличия бэкенда.<br>Сроки и детали обсуждаются индивидуально.",
-        rowsIos: [
-          ["Верстка экрана (UI)", "Разработка интерфейса по макету без бизнес-логики", "5 000 – 10 000 ₽ / ≈ 60 $"],
-          ["Экран с логикой", "UI + бизнес-логика (навигация, обработка действий)", "10 000 – 15 000 ₽ / ≈ 100 – 160 $"],
-          ["Экран с логикой и сетью", "Добавляется работа с API или локальным хранилищем (SwiftData, Core Data)", "от 15 000 ₽ / от 160 $"],
-          ["Приложение под ключ по макету", "Полная разработка по дизайну: верстка, логика, сеть, публикация", "от 40 000 ₽ / от 500 $"]
-        ],
-        webOrderNote: "Закажите сайт под ключ — от простого лендинга до сайта с бэкендом, базой данных и деплоем на домен.",
-        rowsWeb: [
-          ["Вёрстка страницы", "Адаптивная вёрстка по макету без логики (лендинг, одностраничник)", "8 000 – 15 000 ₽ / ≈ 90 – 160 $"],
-          ["Страница с логикой", "Вёрстка + интерактив: формы, валидация, состояние на клиенте", "15 000 – 25 000 ₽ / ≈ 160 – 260 $"],
-          ["Страница с бэкендом", "Добавляется API, база данных, авторизация", "от 30 000 ₽ / от 300 $"],
-          ["Сайт под ключ по макету", "Полная разработка: фронтенд, бэкенд, деплой на домен", "от 60 000 ₽ / от 600 $"]
-        ]
-      },
-      en: {
-        title: "Services & Pricing — Dmitrii Seitsman",
-        servicesTitle: "Full-Cycle Development",
-        servicesSubtitle: "Want to order a website or build an iOS app? I do both — full products or individual screens/pages. Work based on ready designs (Figma or similar).",
-        tabs: { ios: "iOS", web: "Web" },
-        headersIos: ["Service", "Description", "Price (₽ / $)"],
-        headersWeb: ["Service", "Description", "Price (₽ / $)"],
-        note: "Pricing depends on complexity, number of screens/pages, and backend requirements.<br>Timeline and scope are discussed individually.",
-        rowsIos: [
-          ["Screen layout (UI only)", "Static UI based on design, no business logic", "5,000 – 10,000 ₽ / ≈ 60 $"],
-          ["Screen with logic", "UI + business logic (navigation, interactions)", "10,000 – 15,000 ₽ / ≈ 100 – 160 $"],
-          ["Screen with logic & networking", "Adds API integration or local storage (SwiftData, Core Data)", "from 15,000 ₽ / from 160 $"],
-          ["Full app (by design)", "Full cycle: UI, logic, networking, App Store submission", "from 40,000 ₽ / from 500 $"]
-        ],
-        webOrderNote: "Order a website end to end — from a simple landing page to a site with a backend, database, and domain deploy.",
-        rowsWeb: [
-          ["Page layout", "Responsive layout from a design, no logic (landing, single page)", "8,000 – 15,000 ₽ / ≈ 90 – 160 $"],
-          ["Page with logic", "Layout + client-side interactivity: forms, validation, state", "15,000 – 25,000 ₽ / ≈ 160 – 260 $"],
-          ["Page with backend", "Adds an API, database, and authentication", "from 30,000 ₽ / from 300 $"],
-          ["Full website (by design)", "Full cycle: frontend, backend, deploy to a domain", "from 60,000 ₽ / from 600 $"]
-        ]
+    <!-- 💡 JSON-LD -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "serviceType": "iOS App Development",
+        "provider": {
+          "@type": "Person",
+          "name": "Dmitrii Seitsman",
+          "url": "https://seitsman.com",
+          "sameAs": [
+            "https://github.com/DmitriiSeitsman",
+            "https://t.me/dseitsman"
+          ]
+        },
+        "inLanguage": ["ru", "en"],
+        "areaServed": "Worldwide",
+        "description": "Разработка iOS-приложений на Swift, SwiftUI и UIKit. Full-cycle mobile development."
       }
-    };
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "serviceType": "Web Development",
+        "provider": {
+          "@type": "Person",
+          "name": "Dmitrii Seitsman",
+          "url": "https://seitsman.com",
+          "sameAs": [
+            "https://github.com/DmitriiSeitsman",
+            "https://t.me/dseitsman"
+          ]
+        },
+        "inLanguage": ["ru", "en"],
+        "areaServed": "Worldwide",
+        "description": "Закажите сайт или веб-приложение на React и TypeScript — full-cycle web development, включая бэкенд."
+      }
+    </script>
 
-    document.addEventListener("DOMContentLoaded", () => {
-      const initial = document.documentElement.lang;
-      applyPageLang(initial);
-    });
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="/images/favicon-32.png"
+    />
+    <link rel="apple-touch-icon" href="/images/apple-touch-icon.png" />
+    <link
+      rel="stylesheet"
+      href="/assets/style.css?v={{ site.time | date: '%s' }}"
+    />
 
-    document.addEventListener("langchange", (e) => {
-      const lang = e.detail?.lang || "ru";
-      applyPageLang(lang);
-    });
-
-    document.querySelectorAll(".services-tab").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        const target = btn.dataset.serviceTab;
-        document.querySelectorAll(".services-tab").forEach((b) => b.classList.remove("is-active"));
-        btn.classList.add("is-active");
-        document.querySelectorAll(".services-table-wrap").forEach((w) => w.classList.remove("is-active"));
-        document.getElementById(`wrap-${target}`).classList.add("is-active");
+    <link
+      rel="stylesheet"
+      href="/assets/services.css?v={{ site.time | date: '%s' }}"
+    />
+  </head>
+  <body>
+    <main>
+      <section class="services-wrap">
+        <div class="role" data-en="Services">Услуги</div>
+        <h1 data-en="iOS and web development">Разработка для iOS и веба</h1>
+        <p
+          id="services-subtitle"
+          data-en="I can build a new product or extend an existing one. We can start with a short description of the task, a Figma design or your current codebase."
+        >
+          Беру в работу и новые проекты, и доработки существующих. Начать можно
+          с описания задачи, макета в Figma или готового кода.
+        </p>
+        <div class="services-tabs" role="group" aria-label="Направление">
+          <button
+            class="services-tab is-active"
+            data-service-tab="ios"
+            id="stab-ios"
+            aria-controls="wrap-ios"
+            data-en="iOS apps"
+          >
+            Приложения iOS
+          </button>
+          <button
+            class="services-tab"
+            data-service-tab="web"
+            id="stab-web"
+            aria-controls="wrap-web"
+            data-en="Web"
+          >
+            Сайты и сервисы
+          </button>
+        </div>
+        <div class="services-table-wrap is-active" id="wrap-ios">
+          <section class="service-lead">
+            <div>
+              <div class="project-kind" data-en="A complete iOS app">
+                Приложение под ключ
+              </div>
+              <h2 data-en="From idea to App Store">От идеи до публикации</h2>
+              <p
+                data-en="I map out user flows, build the interface in SwiftUI or UIKit and connect the data. I prepare a TestFlight build and help submit the app for App Store review."
+              >
+                Продумываю путь пользователя, собираю интерфейс на SwiftUI или
+                UIKit и подключаю данные. Готовлю сборку для тестирования в
+                TestFlight и помогаю отправить приложение на проверку в App
+                Store.
+              </p>
+              <a class="go" href="Snapty.html" data-en="See Snapty ↗"
+                >Посмотреть Snapty ↗</a
+              >
+            </div>
+            <a class="service-shot" href="Snapty.html" aria-label="Snapty"
+              ><img
+                width="900"
+                height="1948"
+                data-shot="snapty_01"
+                src="images/snapty_01_ru.webp"
+                alt=""
+            /></a>
+          </section>
+          <div class="service-options">
+            <section>
+              <span aria-hidden="true">01</span>
+              <h3 data-en="Interface development">Интерфейс по макету</h3>
+              <p
+                data-en="I turn Figma designs into native screens that adapt to iPhone sizes, dark mode and longer translations."
+              >
+                Переношу экраны из Figma в код. Учитываю разные размеры iPhone,
+                тёмную тему и длинные надписи на втором языке.
+              </p>
+            </section>
+            <section>
+              <span aria-hidden="true">02</span>
+              <h3 data-en="New features">Новые функции</h3>
+              <p
+                data-en="I add features such as filtered search, booking calendars and order forms, including input validation and loading states."
+              >
+                Добавляю в приложение отдельные сценарии, например поиск с
+                фильтрами, календарь записей или форму создания заказа.
+                Обрабатываю ошибки ввода и состояния загрузки.
+              </p>
+            </section>
+            <section>
+              <span aria-hidden="true">03</span>
+              <h3 data-en="Storage and sync">Данные и синхронизация</h3>
+              <p
+                data-en="I integrate your API, set up local storage for offline use and use CloudKit to sync data across Apple devices."
+              >
+                Подключаю приложение к вашему API. Для работы без сети
+                настраиваю хранение на устройстве, а для обмена данными между
+                устройствами Apple — синхронизацию через CloudKit.
+              </p>
+            </section>
+          </div>
+        </div>
+        <div class="services-table-wrap" id="wrap-web">
+          <section class="service-lead">
+            <div>
+              <div class="project-kind" data-en="A complete web project">
+                Веб-проект под ключ
+              </div>
+              <h2 data-en="From design to launch">От макета до запуска</h2>
+              <p
+                data-en="I build sites and web apps in React and TypeScript. For accounts and shared workspaces, I connect a backend and database, then deploy the project to your domain."
+              >
+                Разрабатываю сайты и веб-приложения на React и TypeScript. Для
+                личных кабинетов и совместной работы подключаю сервер и базу
+                данных. Настраиваю публикацию на вашем домене.
+              </p>
+              <a class="go" href="XOgame.html" data-en="See XOgame ↗"
+                >Посмотреть XOgame ↗</a
+              >
+            </div>
+            <a class="service-shot" href="XOgame.html" aria-label="XOgame"
+              ><img
+                width="1600"
+                height="928"
+                data-shot="xogame_01"
+                src="images/xogame_01_ru.webp"
+                alt=""
+            /></a>
+          </section>
+          <div class="service-options">
+            <section>
+              <span aria-hidden="true">01</span>
+              <h3 data-en="Landing pages and websites">Лендинги и сайты</h3>
+              <p
+                data-en="I build responsive layouts from your designs and set up language switching, search metadata and link previews."
+              >
+                Собираю адаптивные страницы по макету. Настраиваю переключение
+                языков, метаданные для поиска и предпросмотр ссылок в
+                мессенджерах.
+              </p>
+            </section>
+            <section>
+              <span aria-hidden="true">02</span>
+              <h3 data-en="Interactive pages">Интерактивные страницы</h3>
+              <p
+                data-en="I add forms, filters and search, then connect them to your API so visitors can submit requests and see the results."
+              >
+                Добавляю формы заявок, фильтры и поиск. Подключаю их к вашему
+                API, чтобы посетители могли отправить заявку и увидеть
+                результат.
+              </p>
+            </section>
+            <section>
+              <span aria-hidden="true">03</span>
+              <h3 data-en="Backend and database">Сервер и база данных</h3>
+              <p
+                data-en="I design APIs and set up sign-in, permissions and data storage. For multi-user services, I build live updates that do not require a page refresh."
+              >
+                Проектирую API, настраиваю вход в аккаунт и права доступа. Для
+                многопользовательских сервисов реализую обновление данных без
+                перезагрузки страницы.
+              </p>
+            </section>
+          </div>
+        </div>
+        <section class="estimate">
+          <div>
+            <h2 data-en="How I estimate a project">Как я оцениваю проект</h2>
+            <p
+              data-en="Tell me who will use the product, what they need to do and when you’d like to launch. If you have designs or a working version, include a link. I’ll review the screens and integrations with you and propose a timeline and cost for each stage."
+            >
+              Расскажите, кто будет пользоваться продуктом, какие задачи он
+              должен решать и когда хотите запуститься. Если есть макеты или
+              рабочая версия, пришлите ссылку. Я уточню, какие экраны и
+              интеграции нужны, и предложу сроки и стоимость по этапам.
+            </p>
+          </div>
+          <a
+            class="project-detail-link"
+            href="contacts.html"
+            data-en="Discuss a project ↗"
+            >Обсудить проект ↗</a
+          >
+        </section>
+      </section>
+    </main>
+    <footer id="footer"></footer>
+    <script src="/assets/scripts.js?v={{ site.time | date: '%s' }}"></script>
+    <script>
+      document.addEventListener("langchange", ({ detail: { lang } }) => {
+        document.title =
+          lang === "en"
+            ? "Services — Dmitrii Seitsman"
+            : "Услуги — Дмитрий Сейцман";
+        document
+          .querySelectorAll("[data-shot]")
+          .forEach(
+            (img) =>
+              (img.src = "images/" + img.dataset.shot + "_" + lang + ".webp"),
+          );
       });
-    });
-
-    function applyPageLang(lang) {
-      const t = pageLang[lang] || pageLang.ru;
-
-      document.title = t.title;
-      document.getElementById("services-title").innerHTML = t.servicesTitle;
-      document.getElementById("services-subtitle").innerHTML = t.servicesSubtitle;
-      document.getElementById("note").innerHTML = t.note;
-      document.getElementById("web-order-note").textContent = t.webOrderNote;
-      document.getElementById("stab-ios").textContent = t.tabs.ios;
-      document.getElementById("stab-web").textContent = t.tabs.web;
-
-      ["th-ios-service", "th-ios-desc", "th-ios-price"].forEach((id, i) => {
-        const th = document.getElementById(id);
-        if (th) th.textContent = t.headersIos[i];
-      });
-      ["th-web-service", "th-web-desc", "th-web-price"].forEach((id, i) => {
-        const th = document.getElementById(id);
-        if (th) th.textContent = t.headersWeb[i];
-      });
-
-      const iosIds = [
-        ["ios1-name","ios1-desc","ios1-price"],
-        ["ios2-name","ios2-desc","ios2-price"],
-        ["ios3-name","ios3-desc","ios3-price"],
-        ["ios4-name","ios4-desc","ios4-price"]
-      ];
-      iosIds.forEach((row, i) => fillRow(row, t.rowsIos[i], t.headersIos));
-
-      const webIds = [
-        ["web1-name","web1-desc","web1-price"],
-        ["web2-name","web2-desc","web2-price"],
-        ["web3-name","web3-desc","web3-price"],
-        ["web4-name","web4-desc","web4-price"]
-      ];
-      webIds.forEach((row, i) => fillRow(row, t.rowsWeb[i], t.headersWeb));
-    }
-
-    function fillRow(ids, values, headers) {
-      const [nId, dId, pId] = ids;
-      const nEl = document.getElementById(nId);
-      const dEl = document.getElementById(dId);
-      const pEl = document.getElementById(pId);
-
-      if (nEl) {
-        nEl.innerHTML = "<strong>" + values[0] + "</strong>";
-        nEl.setAttribute("data-label", headers[0]);
-      }
-      if (dEl) {
-        dEl.textContent = values[1];
-        dEl.setAttribute("data-label", headers[1]);
-      }
-      if (pEl) {
-        pEl.textContent = values[2];
-        pEl.setAttribute("data-label", headers[2]);
-      }
-    }
-  </script>
-</body>
+      const tabs = document.querySelectorAll(".services-tab");
+      tabs.forEach((button) =>
+        button.addEventListener("click", () => {
+          for (const tab of tabs) {
+            tab.classList.toggle("is-active", tab === button);
+            document
+              .getElementById(tab.getAttribute("aria-controls"))
+              .classList.toggle("is-active", tab === button);
+          }
+        }),
+      );
+    </script>
+  </body>
 </html>
