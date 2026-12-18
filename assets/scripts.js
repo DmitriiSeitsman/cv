@@ -66,7 +66,6 @@
       preview.height = en ? 572 : 681;
       preview.src = "diplomas/diploma_" + lang + "_preview.jpg";
     }
-    $("#footer").textContent = "© " + new Date().getFullYear() + " " + name;
     $(".portfolio-tabs")?.setAttribute(
       "aria-label",
       en ? "Platform" : "Платформа",

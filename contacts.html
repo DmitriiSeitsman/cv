@@ -100,7 +100,8 @@
               <rect x="2" y="4" width="20" height="16" rx="3" />
               <path d="m3 6 9 7 9-7" /></svg
             ><span id="email-label">Почта:</span>
-            <a href="#" id="email-link">Написать письмо</a>
+            <button type="button" id="email-link" data-compose-email hidden>Написать письмо</button>
+            <noscript>Чтобы написать мне на почту, включите JavaScript в браузере.</noscript>
           </div>
 
           <div class="contact-card" id="telegram-card">
@@ -138,9 +139,10 @@
       </section>
     </main>
 
-    <footer id="footer"></footer>
+    {% include footer.html %}
 
     <script src="/assets/scripts.js?v={{ site.time | date: '%s' }}"></script>
+    <script src="/assets/email.js?v={{ site.time | date: '%s' }}"></script>
     <script>
       const pageLang = {
         ru: {
@@ -166,26 +168,6 @@
       };
 
       const hidden = {
-        email: [
-          "s",
-          "e",
-          "y",
-          "t",
-          "s",
-          "m",
-          "a",
-          "n",
-          "@",
-          "g",
-          "m",
-          "a",
-          "i",
-          "l",
-          ".",
-          "c",
-          "o",
-          "m",
-        ].join(""),
         telegram: [
           "h",
           "t",
@@ -252,7 +234,6 @@
       const telegramLink = document.getElementById("telegram-link");
       const githubLink = document.getElementById("github-link");
 
-      emailLink.href = "mailto:" + hidden.email;
       telegramLink.href = hidden.telegram;
       githubLink.href = hidden.github;
       for (const link of [telegramLink, githubLink]) {
