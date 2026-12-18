@@ -1266,14 +1266,15 @@ td:last-child {
   letter-spacing: -0.04em;
   margin: 40px 0 12px;
 }
-.contact-card a {
+.contact-card :is(a, button) {
+  text-align: left;
   color: var(--blue);
   font-size: 15px;
 }
-.contact-card a:after {
+.contact-card :is(a, button):after {
   content: " ↗";
 }
-.contact-card a:before {
+.contact-card :is(a, button):before {
   content: "";
   position: absolute;
   inset: 0;

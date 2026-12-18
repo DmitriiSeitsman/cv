@@ -89,7 +89,8 @@
 .policy-copy a:hover {
   text-decoration-thickness: 2px;
 }
-.policy-contact {
+.policy-contact:not([hidden]) {
+  color: var(--blue);
   display: inline-flex;
   align-items: center;
   gap: 12px;
@@ -98,6 +99,10 @@
   border-radius: 14px;
   font-weight: bold;
   margin-top: 20px;
+}
+.policy-contact:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
 }
 @media (max-width: 780px) {
   .policy-body {

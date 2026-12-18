@@ -229,7 +229,7 @@
               переписку. Если правила изменятся, я опубликую новую редакцию на
               этой странице и обновлю дату вверху.
             </p>
-            <a class="policy-contact" href="mailto:seytsman&#64;gmail.com"
+            <button type="button" class="policy-contact" data-compose-email hidden
               ><svg
                 aria-hidden="true"
                 width="21"
@@ -243,13 +243,15 @@
               >
                 <rect x="2" y="4" width="20" height="16" rx="3" />
                 <path d="m3 6 9 7 9-7" /></svg
-              >seytsman&#64;gmail.com</a
-            >
+              ><span data-en="Send an email">Написать письмо</span>
+            </button>
+            <noscript>Чтобы написать мне на почту, включите JavaScript в браузере.</noscript>
           </section>
         </div>
       </div>
     </main>
     {% include footer.html %}
     <script src="/assets/scripts.js?v={{ site.time | date: '%s' }}"></script>
+    <script src="/assets/email.js?v={{ site.time | date: '%s' }}"></script>
   </body>
 </html>
