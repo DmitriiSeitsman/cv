@@ -1,0 +1,151 @@
+.service-lead,
+.estimate {
+  border-radius: 26px;
+  padding: clamp(30px, 4vw, 60px);
+  overflow: hidden;
+}
+.service-lead {
+  display: grid;
+  grid-template-columns: 58% 42%;
+  background:
+    radial-gradient(ellipse at 98% 90%, var(--fade), transparent 55%),
+    var(--panel);
+  position: relative;
+}
+.service-lead h2,
+.estimate h2 {
+  margin: 14px 0;
+  font-size: clamp(30px, 3.2vw, 48px);
+}
+.service-lead p,
+.estimate p {
+  max-width: 660px;
+  margin: 0;
+  font-size: 17px;
+}
+.service-shot {
+  position: absolute;
+  top: 15%;
+  right: 12%;
+  width: 23%;
+  rotate: 8deg;
+}
+.service-shot img {
+  width: 100%;
+  height: auto;
+  display: block;
+  box-shadow: 0 12px 30px #132a522a;
+}
+#wrap-ios img {
+  border: 6px solid #131824;
+  border-radius: 15% / 7%;
+  box-shadow:
+    0 0 0 2px #8892a6,
+    0 12px 24px #17284d40;
+}
+#wrap-web .service-shot {
+  width: 43%;
+  top: 50%;
+  translate: 0 -50%;
+  right: -6%;
+  rotate: 4deg;
+}
+#wrap-web img {
+  border-radius: 16px;
+}
+.service-options {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 4%;
+  padding: 56px 0;
+}
+.service-options span {
+  color: var(--blue);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+}
+.service-options h3 {
+  margin: 16px 0 12px;
+  font-size: clamp(21px, 1.9vw, 28px);
+}
+.service-options p {
+  margin: 0;
+}
+.estimate {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  background: var(--ghost);
+}
+.estimate h2 {
+  font-size: clamp(26px, 2.4vw, 36px);
+  margin-top: 0;
+}
+.estimate a {
+  white-space: nowrap;
+  font-weight: bold;
+  font-size: 14px;
+}
+.estimate a:hover {
+  background: var(--blue);
+}
+@media (max-width: 900px) {
+  .service-options {
+    grid-template-columns: 1fr;
+    gap: 26px;
+    padding: 36px 0;
+  }
+  .estimate {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+  .service-shot {
+    width: 30%;
+    right: 6%;
+  }
+}
+@media (max-width: 760px) {
+  .services-tabs {
+    display: flex;
+    max-width: 400px;
+  }
+  .services-tab {
+    font-size: 13px;
+    padding: 13px 4px;
+    flex: 1;
+  }
+  .service-lead,
+  .estimate {
+    padding: 24px;
+    border-radius: 20px;
+  }
+  .service-lead {
+    display: block;
+    padding-bottom: 0;
+  }
+  .service-lead p,
+  .estimate p {
+    font-size: 16px;
+  }
+  .service-shot,
+  #wrap-web .service-shot {
+    display: block;
+    position: relative;
+    inset: auto;
+    translate: none;
+    width: 65%;
+    max-width: 260px;
+    margin: 32px auto 0;
+    height: min(54vw, 250px);
+  }
+  #wrap-web .service-shot {
+    width: 98%;
+    max-width: 460px;
+    height: min(42vw, 240px);
+  }
+  .services-wrap .go {
+    margin: 22px 0 0;
+  }
+}
