@@ -1,293 +1,638 @@
 ---
 ---
-<!DOCTYPE html>
+
+<!doctype html>
 <html lang="ru">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Портфолио — Дмитрий Сейцман</title>
-  <meta name="description" content="Портфолио iOS- и веб-разработчика Dmitrii Seitsman: приложения на Swift/SwiftUI, включая Snapty (App Store), и веб-проекты на React/TypeScript и Next.js, включая XOgame и сайт snapty.pro." />
-  <meta name="keywords" content="портфолио iOS разработчика, портфолио веб-разработчика, iOS Developer portfolio, Web Developer portfolio, Swift, SwiftUI, UIKit, React, TypeScript, App Store, Snapty, XOgame, Next.js, разработка сайтов, лендинг" />
-  <meta name="author" content="Dmitrii Seitsman" />
-  <meta name="robots" content="index, follow" />
-  <meta name="theme-color" content="#0E0E0F" />
-  <script src="/assets/theme-init.js?v={{ site.time | date: '%s' }}"></script>
-  <link rel="alternate" href="https://seitsman.com/portfolio.html" hreflang="ru" />
-  <link rel="alternate" href="https://seitsman.com/portfolio.html" hreflang="en" />
-  <link rel="alternate" href="https://seitsman.com/portfolio.html" hreflang="x-default" />
-  <link rel="canonical" href="https://seitsman.com/portfolio.html" />
-  <meta property="og:locale" content="ru_RU" />
-  <meta property="og:title" content="Портфолио — Dmitrii Seitsman | iOS & Web Developer" />
-  <meta property="og:description" content="Проекты iOS-разработки на Swift (Snapty, MovieQuiz, ImageFeed, Tracker, TravelSchedule, ShoppingList, FakeNFT) и веб-разработки на React/TypeScript и Next.js (XOgame, snapty.pro)." />
-  <meta property="og:image" content="https://seitsman.com/images/preview.png" />
-  <meta property="og:url" content="https://seitsman.com/portfolio.html" />
-  <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="Dmitrii Seitsman Portfolio" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Portfolio — Dmitrii Seitsman | iOS & Web Developer" />
-  <meta name="twitter:description" content="iOS developer portfolio with Swift/SwiftUI/UIKit projects and web projects built with React, TypeScript, and Next.js." />
-  <meta name="twitter:image" content="https://seitsman.com/images/preview.png" />
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "CollectionPage",
-    "name": "Portfolio — Dmitrii Seitsman",
-    "url": "https://seitsman.com/portfolio.html",
-    "inLanguage": ["ru", "en"],
-    "about": [
-      "iOS Development",
-      "Swift",
-      "SwiftUI",
-      "UIKit",
-      "Web Development",
-      "React",
-      "TypeScript",
-      "Next.js"
-    ]
-  }
-  </script>
-  <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32.png" />
-  <link rel="apple-touch-icon" href="/images/apple-touch-icon.png" />
-  <link rel="stylesheet" href="/assets/style.css?v={{ site.time | date: '%s' }}" />
-
-
-
-</head>
-
-<body>
-  <main class="portfolio-page">
-    <section id="portfolio">
-      <header class="portfolio-intro">
-        <p class="role" id="portfolio-eyebrow">Избранные работы</p>
-        <h1 id="portfolio-title">Портфолио</h1>
-        <p class="tagline" id="portfolio-tagline">
-          Приложения для iOS, сайты и веб-сервисы. В каждом проекте показываю интерфейс и рассказываю, как он устроен.
-        </p>
-      </header>
-
-      <div class="portfolio-tabs" role="group" aria-label="Платформа">
-        <button class="portfolio-tab is-active" type="button" data-platform-filter="all" id="tab-all">Все</button>
-        <button class="portfolio-tab" type="button" data-platform-filter="ios" id="tab-ios">iOS</button>
-        <button class="portfolio-tab" type="button" data-platform-filter="web" id="tab-web">Web</button>
-      </div>
-
-      <article class="project-card portfolio-featured"
-        data-platform="ios"
-        data-ru-kind="Приложение в App Store"
-        data-en-kind="App Store release"
-        data-ru-desc="Snapty — планировщик для фотографов и видеографов. Мой первый pet-проект, опубликованный в App Store."
-        data-en-desc="Snapty — planner for photographers and videographers. My first pet project, published on the App Store.">
-        <div class="project-content">
-          <span class="project-kind">Приложение в App Store</span>
-          <h3><a href="Snapty.html">Snapty</a></h3>
-          <p class="desc">Snapty — планировщик для фотографов и видеографов. Мой первый pet-проект, опубликованный в App Store.</p>
-          <ul class="project-tags" aria-label="Technologies">
-            <li>SwiftUI</li><li>SwiftData</li><li>CloudKit</li><li>Charts</li>
-          </ul>
-          <div class="project-actions">
-            <a class="project-detail-link" href="Snapty.html">Подробнее</a>
-            <a class="project-external-link" href="https://snapty.pro/" target="_blank" rel="noopener noreferrer">snapty.pro ↗</a>
-            <a class="github-link" href="https://apps.apple.com/app/snapty-photo-planner/id6766277207" target="_blank" rel="noopener noreferrer">App Store ↗</a>
-          </div>
-        </div>
-        <a class="project-preview project-preview-featured" href="Snapty.html" aria-label="Открыть проект Snapty">
-          <img class="localized-preview" src="images/snapty_01_ru.webp" data-ru-src="images/snapty_01_ru.webp" data-en-src="images/snapty_01_en.webp" alt="Интерфейс Snapty" loading="eager" width="900" height="1948" />
-        </a>
-      </article>
-
-      <article class="project-card portfolio-featured"
-        data-platform="web"
-        data-ru-kind="Веб-проект"
-        data-en-kind="Web project"
-        data-ru-desc="XOgame — крестики-нолики онлайн: с ботом, с другом по ссылке или со случайным соперником. Свой фронтенд и свой бэкенд с realtime-синхронизацией."
-        data-en-desc="XOgame — online tic-tac-toe: vs a bot, with a friend by link, or a random opponent. Custom frontend and backend with realtime move sync.">
-        <div class="project-content">
-          <span class="project-kind">Веб-проект</span>
-          <h3><a href="XOgame.html">XOgame</a></h3>
-          <p class="desc">XOgame — крестики-нолики онлайн: с ботом, с другом по ссылке или со случайным соперником. Свой фронтенд и свой бэкенд с realtime-синхронизацией.</p>
-          <ul class="project-tags" aria-label="Technologies">
-            <li>React</li><li>TypeScript</li><li>Vapor</li><li>PostgreSQL</li>
-          </ul>
-          <div class="project-actions">
-            <a class="project-detail-link" href="XOgame.html">Подробнее</a>
-            <a class="project-external-link" href="https://xo-game.online/" target="_blank" rel="noopener noreferrer">xo-game.online ↗</a>
-            <a class="github-link" href="https://github.com/DmitriiSeitsman/xogame" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-          </div>
-        </div>
-        <a class="project-preview project-preview-featured" href="XOgame.html" aria-label="Открыть проект XOgame">
-          <img class="localized-preview" src="images/xogame_01_ru.webp" data-ru-src="images/xogame_01_ru.webp" data-en-src="images/xogame_01_en.webp" alt="Интерфейс XOgame" loading="lazy" width="1600" height="928" />
-        </a>
-      </article>
-
-      <article class="project-card portfolio-featured"
-        data-platform="web"
-        data-ru-kind="Сайт-лендинг"
-        data-en-kind="Landing website"
-        data-ru-desc="Сайт приложения Snapty: лендинг на Next.js со статическим экспортом, RU/EN-локализацией, светлой и тёмной темой и полноценным SEO — hreflang, sitemap и структурированные данные для поисковиков."
-        data-en-desc="Website for the Snapty app: a Next.js landing page with static export, RU/EN localization, light and dark themes, and full SEO — hreflang, sitemap, and structured data for search engines.">
-        <div class="project-content">
-          <span class="project-kind">Сайт-лендинг</span>
-          <h3><a href="https://snapty.pro/" target="_blank" rel="noopener noreferrer">snapty.pro</a></h3>
-          <p class="desc">Сайт приложения Snapty: лендинг на Next.js со статическим экспортом, RU/EN-локализацией, светлой и тёмной темой и полноценным SEO — hreflang, sitemap и структурированные данные для поисковиков.</p>
-          <ul class="project-tags" aria-label="Technologies">
-            <li>Next.js</li><li>TypeScript</li><li>Tailwind CSS</li><li>SEO</li>
-          </ul>
-          <div class="project-actions">
-            <a class="project-external-link" href="https://snapty.pro/" target="_blank" rel="noopener noreferrer">snapty.pro ↗</a>
-          </div>
-        </div>
-        <a class="project-preview project-preview-featured" href="https://snapty.pro/" target="_blank" rel="noopener noreferrer" aria-label="Открыть проект snapty.pro">
-          <img class="localized-preview" src="images/snaptylanding_01_ru.webp" data-ru-src="images/snaptylanding_01_ru.webp" data-en-src="images/snaptylanding_01_en.webp" alt="Интерфейс snapty.pro" loading="lazy" width="1600" height="928" />
-        </a>
-      </article>
-
-      <div class="portfolio-grid">
-        <article class="project-card" data-platform="ios" data-ru-kind="iOS-проект" data-en-kind="iOS project" data-ru-desc="UIKit + MVC — викторина по фильмам" data-en-desc="UIKit + MVC — movie quiz app">
-          <a class="project-preview" href="MovieQuiz.html" aria-label="Открыть проект MovieQuiz"><img src="images/moviequiz_2.webp" alt="Интерфейс MovieQuiz" loading="lazy" width="900" height="1948" /></a>
-          <div class="project-content">
-            <span class="project-kind">iOS-проект</span>
-            <h3><a href="MovieQuiz.html">MovieQuiz</a></h3>
-            <p class="desc">UIKit + MVC — викторина по фильмам</p>
-            <ul class="project-tags" aria-label="Technologies"><li>UIKit</li><li>MVC</li><li>REST API</li></ul>
-            <div class="project-actions"><a class="project-detail-link" href="MovieQuiz.html">Подробнее</a><a class="github-link" href="https://github.com/DmitriiSeitsman/MovieQuiz" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
-          </div>
-        </article>
-
-        <article class="project-card" data-platform="ios" data-ru-kind="iOS-проект" data-en-kind="iOS project" data-ru-desc="MVP + Kingfisher — фото-лента в стиле Unsplash" data-en-desc="MVP + Kingfisher — photo feed inspired by Unsplash">
-          <a class="project-preview" href="ImageFeed.html" aria-label="Открыть проект ImageFeed"><img src="images/imagefeed_2.webp" alt="Интерфейс ImageFeed" loading="lazy" width="900" height="1948" /></a>
-          <div class="project-content">
-            <span class="project-kind">iOS-проект</span>
-            <h3><a href="ImageFeed.html">ImageFeed</a></h3>
-            <p class="desc">MVP + Kingfisher — фото-лента в стиле Unsplash</p>
-            <ul class="project-tags" aria-label="Technologies"><li>UIKit</li><li>MVP</li><li>Kingfisher</li></ul>
-            <div class="project-actions"><a class="project-detail-link" href="ImageFeed.html">Подробнее</a><a class="github-link" href="https://github.com/DmitriiSeitsman/ImageFeed" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
-          </div>
-        </article>
-
-        <article class="project-card" data-platform="ios" data-ru-kind="iOS-проект" data-en-kind="iOS project" data-ru-desc="UIKit + Core Data — трекер привычек" data-en-desc="UIKit + Core Data — habit tracker app">
-          <a class="project-preview" href="Tracker.html" aria-label="Открыть проект Tracker"><img src="images/tracker_2.webp" alt="Интерфейс Tracker" loading="lazy" width="900" height="1948" /></a>
-          <div class="project-content">
-            <span class="project-kind">iOS-проект</span>
-            <h3><a href="Tracker.html">Tracker</a></h3>
-            <p class="desc">UIKit + Core Data — трекер привычек</p>
-            <ul class="project-tags" aria-label="Technologies"><li>UIKit</li><li>Core Data</li></ul>
-            <div class="project-actions"><a class="project-detail-link" href="Tracker.html">Подробнее</a><a class="github-link" href="https://github.com/DmitriiSeitsman/Tracker" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
-          </div>
-        </article>
-
-        <article class="project-card" data-platform="ios" data-ru-kind="iOS-проект" data-en-kind="iOS project" data-ru-desc="SwiftUI + Combine + Yandex API — расписания путешествий" data-en-desc="SwiftUI + Combine + Yandex API — travel schedule viewer">
-          <a class="project-preview" href="TravelSchedule.html" aria-label="Открыть проект TravelSchedule"><img src="images/travelschedule_3.webp" alt="Интерфейс TravelSchedule" loading="lazy" width="900" height="1948" /></a>
-          <div class="project-content">
-            <span class="project-kind">iOS-проект</span>
-            <h3><a href="TravelSchedule.html">TravelSchedule</a></h3>
-            <p class="desc">SwiftUI + Combine + Yandex API — расписания путешествий</p>
-            <ul class="project-tags" aria-label="Technologies"><li>SwiftUI</li><li>Combine</li><li>Yandex API</li></ul>
-            <div class="project-actions"><a class="project-detail-link" href="TravelSchedule.html">Подробнее</a><a class="github-link" href="https://github.com/DmitriiSeitsman/TravelSchedule" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
-          </div>
-        </article>
-
-        <article class="project-card" data-platform="ios" data-ru-kind="iOS-проект" data-en-kind="iOS project" data-ru-desc="SwiftData + MVVM + SwiftUI — список покупок" data-en-desc="SwiftData + MVVM + SwiftUI — shopping list app">
-          <a class="project-preview" href="ShoppingList.html" aria-label="Открыть проект ShoppingList"><img src="images/shoppinglist_2.webp" alt="Интерфейс ShoppingList" loading="lazy" width="900" height="1948" /></a>
-          <div class="project-content">
-            <span class="project-kind">iOS-проект</span>
-            <h3><a href="ShoppingList.html">ShoppingList</a></h3>
-            <p class="desc">SwiftData + MVVM + SwiftUI — список покупок</p>
-            <ul class="project-tags" aria-label="Technologies"><li>SwiftUI</li><li>MVVM</li><li>SwiftData</li></ul>
-            <div class="project-actions"><a class="project-detail-link" href="ShoppingList.html">Подробнее</a><a class="github-link" href="https://github.com/DmitriiSeitsman/ShoppingList" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
-          </div>
-        </article>
-
-        <article class="project-card" data-platform="ios" data-ru-kind="iOS-проект" data-en-kind="iOS project" data-ru-desc="SwiftUI — NFT-маркетплейс: каталог, лайки, корзина, оформление заказа" data-en-desc="SwiftUI — NFT marketplace: catalog, likes, cart, checkout flow">
-          <a class="project-preview" href="FakeNFT.html" aria-label="Открыть проект FakeNFT"><img src="images/fakenft_2.webp" alt="Интерфейс FakeNFT" loading="lazy" width="900" height="1948" /></a>
-          <div class="project-content">
-            <span class="project-kind">iOS-проект</span>
-            <h3><a href="FakeNFT.html">FakeNFT</a></h3>
-            <p class="desc">SwiftUI — NFT-маркетплейс: каталог, лайки, корзина, оформление заказа</p>
-            <ul class="project-tags" aria-label="Technologies"><li>SwiftUI</li><li>MVVM</li><li>REST API</li></ul>
-            <div class="project-actions"><a class="project-detail-link" href="FakeNFT.html">Подробнее</a><a class="github-link" href="https://github.com/DmitriiSeitsman/FakeNFT" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
-          </div>
-        </article>
-      </div>
-
-    </section>
-  </main>
-
-  <footer id="footer"></footer>
-
-  <script src="/assets/scripts.js?v={{ site.time | date: '%s' }}"></script>
-  <script>
-    const pageLang = {
-      ru: {
-        title: "Портфолио — Дмитрий Сейцман",
-        eyebrow: "Избранные работы",
-        portfolioTitle: "Портфолио",
-        portfolioTagline: "Приложения для iOS, сайты и веб-сервисы. В каждом проекте показываю интерфейс и рассказываю, как он устроен.",
-        detailLink: "Подробнее",
-        technologiesLabel: "Технологии",
-        tabs: { all: "Все", ios: "iOS", web: "Web" }
-      },
-      en: {
-        title: "Portfolio — Dmitrii Seitsman",
-        eyebrow: "Selected work",
-        portfolioTitle: "Portfolio",
-        portfolioTagline: "Explore my iOS apps, websites and web services, from the interface to the code behind it.",
-        detailLink: "View case",
-        technologiesLabel: "Technologies",
-        tabs: { all: "All", ios: "iOS", web: "Web" }
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Портфолио — Дмитрий Сейцман</title>
+    <meta
+      name="description"
+      content="Портфолио iOS- и веб-разработчика Dmitrii Seitsman: приложения на Swift/SwiftUI, включая Snapty (App Store), и веб-проекты на React/TypeScript и Next.js, включая XOgame и сайт snapty.pro."
+    />
+    <meta
+      name="keywords"
+      content="портфолио iOS разработчика, портфолио веб-разработчика, iOS Developer portfolio, Web Developer portfolio, Swift, SwiftUI, UIKit, React, TypeScript, App Store, Snapty, XOgame, Next.js, разработка сайтов, лендинг"
+    />
+    <meta name="author" content="Dmitrii Seitsman" />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#0E0E0F" />
+    <script src="/assets/theme-init.js?v={{ site.time | date: '%s' }}"></script>
+    <link
+      rel="alternate"
+      href="https://seitsman.com/portfolio.html"
+      hreflang="ru"
+    />
+    <link
+      rel="alternate"
+      href="https://seitsman.com/portfolio.html"
+      hreflang="en"
+    />
+    <link
+      rel="alternate"
+      href="https://seitsman.com/portfolio.html"
+      hreflang="x-default"
+    />
+    <link rel="canonical" href="https://seitsman.com/portfolio.html" />
+    <meta property="og:locale" content="ru_RU" />
+    <meta
+      property="og:title"
+      content="Портфолио — Dmitrii Seitsman | iOS & Web Developer"
+    />
+    <meta
+      property="og:description"
+      content="Проекты iOS-разработки на Swift (Snapty, MovieQuiz, ImageFeed, Tracker, TravelSchedule, ShoppingList, FakeNFT) и веб-разработки на React/TypeScript и Next.js (XOgame, snapty.pro)."
+    />
+    <meta
+      property="og:image"
+      content="https://seitsman.com/images/preview.png"
+    />
+    <meta property="og:url" content="https://seitsman.com/portfolio.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Dmitrii Seitsman Portfolio" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Portfolio — Dmitrii Seitsman | iOS & Web Developer"
+    />
+    <meta
+      name="twitter:description"
+      content="iOS developer portfolio with Swift/SwiftUI/UIKit projects and web projects built with React, TypeScript, and Next.js."
+    />
+    <meta
+      name="twitter:image"
+      content="https://seitsman.com/images/preview.png"
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        "name": "Portfolio — Dmitrii Seitsman",
+        "url": "https://seitsman.com/portfolio.html",
+        "inLanguage": ["ru", "en"],
+        "about": [
+          "iOS Development",
+          "Swift",
+          "SwiftUI",
+          "UIKit",
+          "Web Development",
+          "React",
+          "TypeScript",
+          "Next.js"
+        ]
       }
-    };
+    </script>
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="/images/favicon-32.png"
+    />
+    <link rel="apple-touch-icon" href="/images/apple-touch-icon.png" />
+    <link
+      rel="stylesheet"
+      href="/assets/style.css?v={{ site.time | date: '%s' }}"
+    />
+  </head>
 
-    function applyPageLang(lang) {
-      const t = pageLang[lang];
-      document.title = t.title;
-      document.getElementById("portfolio-eyebrow").textContent = t.eyebrow;
-      document.getElementById("portfolio-title").innerHTML = t.portfolioTitle;
-      document.getElementById("portfolio-tagline").innerHTML = t.portfolioTagline;
-      document.getElementById("tab-all").textContent = t.tabs.all;
-      document.getElementById("tab-ios").textContent = t.tabs.ios;
-      document.getElementById("tab-web").textContent = t.tabs.web;
-
-      document.querySelectorAll(".project-card").forEach((card) => {
-        const desc = card.querySelector(".desc");
-        const kind = card.querySelector(".project-kind");
-        desc.textContent = card.getAttribute(`data-${lang}-desc`);
-        kind.textContent = card.getAttribute(`data-${lang}-kind`);
-        const detailLink = card.querySelector(".project-detail-link");
-        if (detailLink) detailLink.textContent = t.detailLink;
-
-        const projectName = card.querySelector("h3").textContent.trim();
-        const preview = card.querySelector(".project-preview");
-        const image = preview.querySelector("img");
-        preview.setAttribute("aria-label", lang === "ru" ? `Открыть проект ${projectName}` : `Open the ${projectName} project`);
-        image.alt = lang === "ru" ? `Интерфейс ${projectName}` : `${projectName} interface`;
-        card.querySelector(".project-tags").setAttribute("aria-label", t.technologiesLabel);
+  <body>
+    <main class="portfolio-page">
+      <section id="portfolio">
+        <header class="portfolio-intro">
+          <div>
+            <div class="role" data-en="Selected work">Избранные работы</div>
+            <h1 data-en="Portfolio">Портфолио</h1>
+          </div>
+          <div class="portfolio-tabs" role="group" aria-label="Платформа">
+            <button
+              class="portfolio-tab is-active"
+              id="tab-all"
+              data-platform-filter="all"
+              data-en="All"
+            >
+              Все
+            </button>
+            <button
+              class="portfolio-tab"
+              id="tab-ios"
+              data-platform-filter="ios"
+            >
+              iOS
+            </button>
+            <button
+              class="portfolio-tab"
+              id="tab-web"
+              data-platform-filter="web"
+            >
+              Web
+            </button>
+          </div>
+        </header>
+        <article class="project-card portfolio-featured" data-platform="ios">
+          <div class="project-content">
+            <span class="project-kind" data-en="iOS · On the App Store"
+              >iOS · Приложение в App Store</span
+            >
+            <h2><a href="Snapty.html">Snapty</a></h2>
+            <p
+              class="desc"
+              data-en="A planner for photographers and videographers. Schedule shoots, save client details and set reminders in one place."
+            >
+              Планировщик для фотографов и видеографов. В одном месте можно
+              назначить съёмку, сохранить контакты клиента и настроить
+              напоминание.
+            </p>
+            <ul class="project-tags" aria-label="Technologies">
+              <li>SwiftUI</li>
+              <li>SwiftData</li>
+              <li>CloudKit</li>
+              <li>Charts</li>
+            </ul>
+            <div class="project-actions">
+              <a
+                class="project-detail-link"
+                href="Snapty.html"
+                data-en="View project"
+                >О проекте</a
+              >
+              <a
+                class="project-external-link"
+                href="https://snapty.pro/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >snapty.pro ↗</a
+              >
+              <a
+                class="github-link"
+                href="https://apps.apple.com/app/snapty-photo-planner/id6766277207"
+                target="_blank"
+                rel="noopener noreferrer"
+                >App Store ↗</a
+              >
+            </div>
+          </div>
+          <a class="project-preview" href="Snapty.html" aria-label="Snapty"
+            ><span
+              ><img
+                src="images/snapty_01_ru.webp"
+                data-ru-src="images/snapty_01_ru.webp"
+                data-en-src="images/snapty_01_en.webp"
+                alt=""
+                loading="eager" /></span
+            ><span
+              ><img
+                src="images/snapty_03_ru.webp"
+                data-ru-src="images/snapty_03_ru.webp"
+                data-en-src="images/snapty_03_en.webp"
+                alt=""
+                loading="eager" /></span
+          ></a>
+        </article>
+        <div class="web-pair" data-platform="web">
+          <article class="project-card xogame" data-platform="web">
+            <a class="project-preview" href="XOgame.html" aria-label="XOgame"
+              ><span
+                ><img
+                  src="images/xogame_01_ru.webp"
+                  data-ru-src="images/xogame_01_ru.webp"
+                  data-en-src="images/xogame_01_en.webp"
+                  alt=""
+                  loading="lazy" /></span
+            ></a>
+            <div class="project-content">
+              <span class="project-kind" data-en="Browser game"
+                >Игра в браузере</span
+              >
+              <h2><a href="XOgame.html">XOgame</a></h2>
+              <p
+                class="desc"
+                data-en="Play tic-tac-toe in real time. Invite a friend with a link, find a random opponent or play against a bot."
+              >
+                Крестики-нолики с синхронизацией ходов в реальном времени. Можно
+                пригласить друга по ссылке, найти соперника или сыграть с ботом.
+              </p>
+              <ul class="project-tags" aria-label="Technologies">
+                <li>React</li>
+                <li>TypeScript</li>
+                <li>Vapor</li>
+                <li>PostgreSQL</li>
+              </ul>
+              <div class="project-actions">
+                <a
+                  class="project-detail-link"
+                  href="XOgame.html"
+                  data-en="View project"
+                  >О проекте</a
+                >
+                <a
+                  class="project-external-link"
+                  href="https://xo-game.online/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-en="Play ↗"
+                  >Играть ↗</a
+                >
+                <a
+                  class="github-link"
+                  href="https://github.com/DmitriiSeitsman/xogame"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >GitHub ↗</a
+                >
+              </div>
+            </div>
+          </article>
+          <article class="project-card snaptylanding" data-platform="web">
+            <a
+              class="project-preview"
+              href="https://snapty.pro/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="snapty.pro"
+              ><span
+                ><img
+                  src="images/snaptylanding_01_ru.webp"
+                  data-ru-src="images/snaptylanding_01_ru.webp"
+                  data-en-src="images/snaptylanding_01_en.webp"
+                  alt=""
+                  loading="lazy" /></span
+            ></a>
+            <div class="project-content">
+              <span class="project-kind" data-en="Product website"
+                >Сайт приложения</span
+              >
+              <h2>
+                <a
+                  href="https://snapty.pro/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >snapty.pro</a
+                >
+              </h2>
+              <p
+                class="desc"
+                data-en="A bilingual website that shows photographers how to manage bookings and clients in Snapty, with a direct link to the App Store."
+              >
+                Сайт Snapty на русском и английском языках. Показывает, как
+                вести календарь съёмок и работать с клиентами, и ведёт в App
+                Store.
+              </p>
+              <ul class="project-tags" aria-label="Technologies">
+                <li>Next.js</li>
+                <li>TypeScript</li>
+                <li>Tailwind CSS</li>
+                <li>SEO</li>
+              </ul>
+              <div class="project-actions">
+                <a
+                  class="project-detail-link"
+                  href="https://snapty.pro/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-en="Visit site ↗"
+                  >Открыть сайт ↗</a
+                >
+              </div>
+            </div>
+          </article>
+        </div>
+        <section class="app-collection" data-platform="ios">
+          <h2 data-en="More iOS apps">Другие приложения для iOS</h2>
+          <div class="portfolio-grid">
+            <article class="project-card moviequiz" data-platform="ios">
+              <a
+                class="project-preview"
+                href="MovieQuiz.html"
+                aria-label="MovieQuiz"
+                ><span
+                  ><img
+                    src="images/moviequiz_1.webp"
+                    alt=""
+                    loading="lazy" /></span
+                ><span
+                  ><img
+                    src="images/moviequiz_3.webp"
+                    alt=""
+                    loading="lazy" /></span
+              ></a>
+              <div class="project-content">
+                <span class="project-kind" data-en="Movies">Кино</span>
+                <h3><a href="MovieQuiz.html">MovieQuiz</a></h3>
+                <p
+                  class="desc"
+                  data-en="A movie quiz. Guess a film’s rating from its poster and see your score at the end of each round."
+                >
+                  Викторина по фильмам. Игрок угадывает рейтинг по постеру и
+                  видит свой результат в конце раунда.
+                </p>
+                <ul class="project-tags" aria-label="Technologies">
+                  <li>UIKit</li>
+                  <li>MVC</li>
+                  <li>REST API</li>
+                </ul>
+                <div class="project-actions">
+                  <a
+                    class="project-detail-link"
+                    href="MovieQuiz.html"
+                    data-en="View project"
+                    >О проекте</a
+                  ><a
+                    class="github-link"
+                    href="https://github.com/DmitriiSeitsman/MovieQuiz"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >GitHub ↗</a
+                  >
+                </div>
+              </div>
+            </article>
+            <article class="project-card imagefeed" data-platform="ios">
+              <a
+                class="project-preview"
+                href="ImageFeed.html"
+                aria-label="ImageFeed"
+                ><span
+                  ><img
+                    src="images/imagefeed_3.webp"
+                    alt=""
+                    loading="lazy" /></span
+                ><span
+                  ><img
+                    src="images/imagefeed_4.webp"
+                    alt=""
+                    loading="lazy" /></span
+              ></a>
+              <div class="project-content">
+                <span class="project-kind" data-en="Photography"
+                  >Фотография</span
+                >
+                <h3><a href="ImageFeed.html">ImageFeed</a></h3>
+                <p
+                  class="desc"
+                  data-en="Browse Unsplash photos, view them full screen and like your favorites. Images are cached for faster loading."
+                >
+                  Лента фотографий Unsplash с полноэкранным просмотром, лайками
+                  и кешированием снимков.
+                </p>
+                <ul class="project-tags" aria-label="Technologies">
+                  <li>UIKit</li>
+                  <li>MVP</li>
+                  <li>Kingfisher</li>
+                </ul>
+                <div class="project-actions">
+                  <a
+                    class="project-detail-link"
+                    href="ImageFeed.html"
+                    data-en="View project"
+                    >О проекте</a
+                  ><a
+                    class="github-link"
+                    href="https://github.com/DmitriiSeitsman/ImageFeed"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >GitHub ↗</a
+                  >
+                </div>
+              </div>
+            </article>
+            <article class="project-card tracker" data-platform="ios">
+              <a
+                class="project-preview"
+                href="Tracker.html"
+                aria-label="Tracker"
+                ><span
+                  ><img
+                    src="images/tracker_13.webp"
+                    alt=""
+                    loading="lazy" /></span
+                ><span
+                  ><img
+                    src="images/tracker_14.webp"
+                    alt=""
+                    loading="lazy" /></span
+              ></a>
+              <div class="project-content">
+                <span class="project-kind" data-en="Habits">Привычки</span>
+                <h3><a href="Tracker.html">Tracker</a></h3>
+                <p
+                  class="desc"
+                  data-en="Plan habits by day of the week and track your progress over time."
+                >
+                  Трекер привычек с расписанием по дням недели и статистикой
+                  выполнения.
+                </p>
+                <ul class="project-tags" aria-label="Technologies">
+                  <li>UIKit</li>
+                  <li>Core Data</li>
+                </ul>
+                <div class="project-actions">
+                  <a
+                    class="project-detail-link"
+                    href="Tracker.html"
+                    data-en="View project"
+                    >О проекте</a
+                  ><a
+                    class="github-link"
+                    href="https://github.com/DmitriiSeitsman/Tracker"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >GitHub ↗</a
+                  >
+                </div>
+              </div>
+            </article>
+            <article class="project-card travelschedule" data-platform="ios">
+              <a
+                class="project-preview"
+                href="TravelSchedule.html"
+                aria-label="TravelSchedule"
+                ><span
+                  ><img
+                    src="images/travelschedule_6.webp"
+                    alt=""
+                    loading="lazy" /></span
+                ><span
+                  ><img
+                    src="images/travelschedule_5.webp"
+                    alt=""
+                    loading="lazy" /></span
+              ></a>
+              <div class="project-content">
+                <span class="project-kind" data-en="Travel">Путешествия</span>
+                <h3><a href="TravelSchedule.html">TravelSchedule</a></h3>
+                <p
+                  class="desc"
+                  data-en="Find routes and nearby stations, then filter trips by date and mode of transport."
+                >
+                  Поиск маршрутов и ближайших станций с фильтрами по дате и виду
+                  транспорта.
+                </p>
+                <ul class="project-tags" aria-label="Technologies">
+                  <li>SwiftUI</li>
+                  <li>Combine</li>
+                  <li>Yandex API</li>
+                </ul>
+                <div class="project-actions">
+                  <a
+                    class="project-detail-link"
+                    href="TravelSchedule.html"
+                    data-en="View project"
+                    >О проекте</a
+                  ><a
+                    class="github-link"
+                    href="https://github.com/DmitriiSeitsman/TravelSchedule"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >GitHub ↗</a
+                  >
+                </div>
+              </div>
+            </article>
+            <article class="project-card shoppinglist" data-platform="ios">
+              <a
+                class="project-preview"
+                href="ShoppingList.html"
+                aria-label="ShoppingList"
+                ><span
+                  ><img
+                    src="images/shoppinglist_9.webp"
+                    alt=""
+                    loading="lazy" /></span
+                ><span
+                  ><img
+                    src="images/shoppinglist_14.webp"
+                    alt=""
+                    loading="lazy" /></span
+              ></a>
+              <div class="project-content">
+                <span class="project-kind" data-en="Shopping">Покупки</span>
+                <h3><a href="ShoppingList.html">ShoppingList</a></h3>
+                <p
+                  class="desc"
+                  data-en="Create shopping lists with custom icons and colors. Search and sort items within each list."
+                >
+                  Списки покупок с поиском и сортировкой товаров. Каждому списку
+                  можно задать свой цвет и значок.
+                </p>
+                <ul class="project-tags" aria-label="Technologies">
+                  <li>SwiftUI</li>
+                  <li>MVVM</li>
+                  <li>SwiftData</li>
+                </ul>
+                <div class="project-actions">
+                  <a
+                    class="project-detail-link"
+                    href="ShoppingList.html"
+                    data-en="View project"
+                    >О проекте</a
+                  ><a
+                    class="github-link"
+                    href="https://github.com/DmitriiSeitsman/ShoppingList"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >GitHub ↗</a
+                  >
+                </div>
+              </div>
+            </article>
+            <article class="project-card fakenft" data-platform="ios">
+              <a
+                class="project-preview"
+                href="FakeNFT.html"
+                aria-label="FakeNFT"
+                ><span
+                  ><img
+                    src="images/fakenft_3.webp"
+                    alt=""
+                    loading="lazy" /></span
+                ><span
+                  ><img
+                    src="images/fakenft_2.webp"
+                    alt=""
+                    loading="lazy" /></span
+              ></a>
+              <div class="project-content">
+                <span class="project-kind" data-en="Marketplace"
+                  >Маркетплейс</span
+                >
+                <h3><a href="FakeNFT.html">FakeNFT</a></h3>
+                <p
+                  class="desc"
+                  data-en="Explore NFT collections, save favorites, add items to a cart and check out."
+                >
+                  Каталог NFT с коллекциями, избранным, корзиной и оформлением
+                  заказа.
+                </p>
+                <ul class="project-tags" aria-label="Technologies">
+                  <li>SwiftUI</li>
+                  <li>MVVM</li>
+                  <li>REST API</li>
+                </ul>
+                <div class="project-actions">
+                  <a
+                    class="project-detail-link"
+                    href="FakeNFT.html"
+                    data-en="View project"
+                    >О проекте</a
+                  ><a
+                    class="github-link"
+                    href="https://github.com/DmitriiSeitsman/FakeNFT"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >GitHub ↗</a
+                  >
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+        <div class="work-contact">
+          <h2 data-en="Have a project in mind?">Обсудим ваш проект?</h2>
+          <a
+            class="project-detail-link"
+            href="contacts.html"
+            data-en="Get in touch ↗"
+            >Связаться ↗</a
+          >
+        </div>
+      </section>
+    </main>
+    <footer id="footer"></footer>
+    <script src="/assets/scripts.js?v={{ site.time | date: '%s' }}"></script>
+    <script>
+      document.addEventListener("langchange", ({ detail: { lang } }) => {
+        document.title =
+          lang === "en"
+            ? "Portfolio — Dmitrii Seitsman"
+            : "Портфолио — Дмитрий Сейцман";
+        document
+          .querySelectorAll(".project-tags")
+          .forEach((tags) =>
+            tags.setAttribute(
+              "aria-label",
+              lang === "en" ? "Technologies" : "Технологии",
+            ),
+          );
+        document
+          .querySelectorAll("[data-ru-src]")
+          .forEach(
+            (img) => (img.src = img.getAttribute("data-" + lang + "-src")),
+          );
       });
-
-      document.querySelectorAll(".localized-preview").forEach((image) => {
-        image.src = image.getAttribute(`data-${lang}-src`);
-      });
-    }
-
-    // Фильтр по платформе (iOS / Web / Все)
-    function applyPlatformFilter(platform) {
-      document.querySelectorAll("[data-platform]").forEach((el) => {
-        const show = platform === "all" || el.getAttribute("data-platform") === platform;
-        el.style.display = show ? "" : "none";
-      });
-    }
-
-    document.querySelectorAll(".portfolio-tab").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        document.querySelectorAll(".portfolio-tab").forEach((b) => b.classList.remove("is-active"));
-        btn.classList.add("is-active");
-        applyPlatformFilter(btn.dataset.platformFilter);
-      });
-    });
-
-    const initial = document.documentElement.lang;
-    applyPageLang(initial);
-    applyPlatformFilter("all");
-    document.addEventListener("langchange", (e) => applyPageLang(e.detail.lang));
-  </script>
-</body>
+      const filters = document.querySelectorAll(".portfolio-tab");
+      filters.forEach((button) =>
+        button.addEventListener("click", () => {
+          const platform = button.dataset.platformFilter;
+          filters.forEach((item) =>
+            item.classList.toggle("is-active", item === button),
+          );
+          document.querySelectorAll("[data-platform]").forEach((item) => {
+            item.hidden =
+              platform !== "all" && item.dataset.platform !== platform;
+          });
+        }),
+      );
+    </script>
+  </body>
 </html>
