@@ -1,18 +1,18 @@
+// Set preferences before the first paint, even if storage is blocked.
 (() => {
-  const storageKey = "theme";
-  const savedTheme = localStorage.getItem(storageKey);
-  const systemTheme = window.matchMedia("(prefers-color-scheme: light)").matches
-    ? "light"
-    : "dark";
-  const theme = savedTheme === "light" || savedTheme === "dark"
-    ? savedTheme
-    : systemTheme;
-
-  document.documentElement.dataset.theme = theme;
-  document.documentElement.style.colorScheme = theme;
-
-  const themeColor = document.querySelector('meta[name="theme-color"]');
-  if (themeColor) {
-    themeColor.setAttribute("content", theme === "light" ? "#EBEEF0" : "#0E0E0F");
+  const root = document.documentElement;
+  let theme;
+  try {
+    theme = localStorage.getItem("theme");
+    if (localStorage.getItem("lang") === "en") root.lang = "en";
+  } catch {}
+  if (!["light", "dark"].includes(theme)) {
+    theme = matchMedia("(prefers-color-scheme: dark)").matches
+      ? "dark"
+      : "light";
   }
+  root.dataset.theme = theme;
+  document
+    .querySelector("meta[name=theme-color]")
+    ?.setAttribute("content", theme === "dark" ? "#0b111e" : "#fcfcfd");
 })();

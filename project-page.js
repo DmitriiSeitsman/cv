@@ -37,11 +37,11 @@
   const elements = {};
 
   document.querySelectorAll("[data-case-copy]").forEach((element) => {
-    elements[element.dataset.caseCopy] = element;
+    (elements[element.dataset.caseCopy] ??= []).push(element);
   });
 
   function setText(key, value) {
-    if (elements[key] && value) elements[key].textContent = value;
+    if (value) elements[key]?.forEach(element => element.textContent = value);
   }
 
   function applyLanguage(language) {
@@ -51,6 +51,9 @@
 
     document.documentElement.lang = lang;
     document.title = copy.pageTitle;
+    const english = lang === "en";
+    document.querySelector(".case-tech-list")?.setAttribute("aria-label", english ? "Technologies" : "Технологии");
+    document.querySelector(".case-project-nav")?.setAttribute("aria-label", english ? "Project navigation" : "Навигация по проектам");
 
     Object.entries(labels).forEach(([key, value]) => setText(key, value));
     Object.entries(copy).forEach(([key, value]) => {
@@ -119,6 +122,6 @@
     if (event.key === "Escape") closeLightbox();
   });
 
-  applyLanguage(localStorage.getItem("lang"));
+  applyLanguage(document.documentElement.lang);
   document.addEventListener("langchange", (event) => applyLanguage(event.detail?.lang));
 })();

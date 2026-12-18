@@ -88,177 +88,20 @@
   <link rel="apple-touch-icon" href="/images/apple-touch-icon.png" />
   <link rel="stylesheet" href="style.css" />
 
-  <style>
-    /* ===== Секция и таблица (адаптив без горизонтального скролла) ===== */
-    section.services-wrap {
-      max-width: 980px;
-      margin: 80px auto;
-      padding: 40px 24px;
-      text-align: center;
-      animation: fadeSlideIn 1s ease-out forwards;
-      box-sizing: border-box;
-    }
-    .services-wrap * { box-sizing: border-box; }
 
-    .services-wrap h2 {
-      color: #fff;
-      font-size: 1.8rem;
-      font-weight: 700;
-      margin-bottom: 20px;
-      text-shadow: 0 0 6px rgba(111,168,255,0.4), 0 0 12px rgba(111,168,255,0.3);
-      animation: h2Pulse 3s ease-in-out infinite;
-    }
-
-    .services-wrap p#services-subtitle {
-      color: var(--text-secondary);
-      font-size: 1.05rem;
-      line-height: 1.6;
-      margin-bottom: 30px;
-    }
-
-    .services-tabs {
-      display: flex;
-      gap: 8px;
-      justify-content: center;
-      flex-wrap: wrap;
-      margin: 0 0 30px;
-    }
-    .services-tab {
-      padding: 9px 22px;
-      border-radius: 999px;
-      border: 1px solid rgba(255,255,255,0.14);
-      background: rgba(255,255,255,0.04);
-      color: var(--text-secondary, rgba(255,255,255,0.75));
-      font-size: 14px;
-      font-weight: 600;
-      cursor: pointer;
-      transition: background 0.18s ease, border-color 0.18s ease, color 0.18s ease;
-    }
-    .services-tab:hover {
-      background: rgba(255,255,255,0.08);
-      border-color: rgba(255,255,255,0.22);
-    }
-    .services-tab.is-active {
-      background: linear-gradient(135deg, #ff8a5c, #ff5f9e);
-      border-color: transparent;
-      color: #fff;
-    }
-
-    .services-table-wrap { display: none; }
-    .services-table-wrap.is-active { display: block; }
-    .web-order-note { margin: 0 0 18px; color: var(--text-secondary); font-size: 0.95rem; text-align: center; }
-
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      margin-top: 24px;
-      background: rgba(255, 255, 255, 0.03);
-      border-radius: 12px;
-      box-shadow: 0 4px 18px rgba(0, 0, 0, 0.3);
-      overflow: hidden;
-      transition: box-shadow 0.4s ease;
-    }
-    table:hover { box-shadow: 0 0 20px rgba(187,134,252,0.25); }
-
-    th, td {
-      padding: 14px 18px;
-      text-align: left;
-      vertical-align: top;
-      line-height: 1.5;
-    }
-    th {
-      background: rgba(255, 255, 255, 0.08);
-      color: var(--type);
-      font-weight: 600;
-      letter-spacing: 0.5px;
-    }
-    tr:nth-child(even) { background: rgba(255, 255, 255, 0.03); }
-    tr:hover { background: rgba(255, 255, 255, 0.08); transition: background 0.2s ease; }
-
-    td { color: var(--text-primary); overflow-wrap: anywhere; word-break: break-word; white-space: normal; }
-
-    /* 🔆 Название услуги — белое с зелёным свечением */
-    td strong {
-      color: #fff;
-      text-shadow:
-        0 0 6px rgba(70,196,116,0.55),
-        0 0 14px rgba(70,196,116,0.35);
-      font-weight: 700;
-      display: inline-block;
-      margin-bottom: 4px;
-    }
-
-    .note {
-      margin: 28px auto 0;
-      font-size: 0.95rem;
-      color: var(--text-secondary);
-      text-align: center;
-      line-height: 1.6;
-      max-width: 90%;
-    }
-
-    /* 📱 Мобильная таблица — карточки, БЕЗ горизонтального скролла */
-    @media (max-width: 768px) {
-      section.services-wrap { margin: 40px 16px; padding: 30px 16px; }
-
-      table, tbody, th, td, tr { display: block; width: 100%; }
-      thead, th { display: none; }
-
-      table {
-        border-radius: 0;
-        overflow: visible;
-        box-shadow: none;
-        background: transparent;
-      }
-
-      tr {
-        background: rgba(255,255,255,0.06);
-        margin-bottom: 18px;
-        border-radius: 12px;
-        padding: 16px 14px;
-        box-shadow: 0 2px 8px rgba(0,0,0,0.25);
-      }
-
-      td {
-        display: block;
-        padding: 8px 0;
-        border: none;
-        word-break: break-word;
-        white-space: normal;
-      }
-
-      /* метка поля берём из data-label — JS будет обновлять под язык */
-      td::before {
-        content: attr(data-label);
-        display: block;
-        font-weight: 700;
-        color: var(--type);
-        margin-bottom: 6px;
-      }
-
-      tbody tr:last-child { margin-bottom: 28px; }
-
-      .note { margin-top: 24px; font-size: 0.9rem; max-width: 95%; }
-    }
-
-    @keyframes h2Pulse {
-      0%   { text-shadow: 0 0 6px rgba(111,168,255,0.4), 0 0 12px rgba(111,168,255,0.3); }
-      50%  { text-shadow: 0 0 12px rgba(111,168,255,0.8), 0 0 25px rgba(111,168,255,0.6), 0 0 40px rgba(111,168,255,0.4); }
-      100% { text-shadow: 0 0 6px rgba(111,168,255,0.4), 0 0 12px rgba(111,168,255,0.3); }
-    }
-  </style>
 </head>
 
 <body>
   <main>
     <section class="services-wrap">
-      <h2 id="services-title">Разработка под ключ</h2>
+      <div class="role" data-en="Services & pricing">Услуги и цены</div>
+      <h1 id="services-title">Разработка под ключ</h1>
       <p id="services-subtitle">
         Хотите заказать сайт или сделать iOS-приложение? Разрабатываю оба направления — как весь продукт целиком, так и отдельные экраны/страницы.<br>
         Работаю по готовым макетам из Figma или аналогичных инструментов.
       </p>
 
-      <div class="services-tabs" role="tablist" aria-label="Направление">
+      <div class="services-tabs" role="group" aria-label="Направление">
         <button class="services-tab is-active" type="button" data-service-tab="ios" id="stab-ios">iOS</button>
         <button class="services-tab" type="button" data-service-tab="web" id="stab-web">Web</button>
       </div>
@@ -336,10 +179,11 @@
         Стоимость зависит от сложности, количества экранов/страниц и наличия бэкенда.<br>
         Сроки и детали обсуждаются индивидуально.
       </p>
+    <a href="contacts.html" class="go"><span data-en="Discuss a project">Обсудить проект</span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
     </section>
   </main>
 
-  <footer id="footer">© 2025 Дмитрий Сейцман. Сайт создан на чистом HTML, JS и немного нейросетей.</footer>
+  <footer id="footer"></footer>
 
   <script src="scripts.js"></script>
   <script>
@@ -392,13 +236,12 @@
     };
 
     document.addEventListener("DOMContentLoaded", () => {
-      const initial = localStorage.getItem("lang") || "ru";
+      const initial = document.documentElement.lang;
       applyPageLang(initial);
     });
 
     document.addEventListener("langchange", (e) => {
       const lang = e.detail?.lang || "ru";
-      localStorage.setItem("lang", lang);
       applyPageLang(lang);
     });
 
