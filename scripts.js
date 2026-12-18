@@ -1,191 +1,190 @@
-// 🌐 scripts.js — общий header, переключатель языка и мобильное меню
-
-const langData = {
-  ru: {
-    title: "Дмитрий Сейцман — iOS Разработчик",
-    footer: "© 2025 Дмитрий Сейцман. Сайт создан на чистом HTML, JS и немного нейросетей.",
-  },
-  en: {
-    title: "Dmitrii Seitsman — iOS Developer",
-    footer: "© 2025 Dmitrii Seitsman. Built with pure HTML, JS, and a pinch of AI.",
-  },
-};
-
-let currentLang = localStorage.getItem("lang") || "ru";
-const themeStorageKey = "theme";
-
-function getPreferredTheme() {
-  const savedTheme = localStorage.getItem(themeStorageKey);
-  if (savedTheme === "light" || savedTheme === "dark") return savedTheme;
-  return window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
-}
-
-function updateThemeControl(theme) {
-  const toggle = document.getElementById("theme-toggle");
-  if (!toggle) return;
-
-  const isDark = theme === "dark";
-  const language = document.documentElement.lang === "en" ? "en" : "ru";
-  const label = language === "en"
-    ? (isDark ? "Switch to light theme" : "Switch to dark theme")
-    : (isDark ? "Включить светлую тему" : "Включить тёмную тему");
-
-  toggle.setAttribute("aria-label", label);
-  toggle.setAttribute("title", label);
-  toggle.setAttribute("aria-pressed", String(!isDark));
-}
-
-function applyTheme(theme, persist = false) {
-  document.documentElement.dataset.theme = theme;
-  document.documentElement.style.colorScheme = theme;
-
-  const themeColor = document.querySelector('meta[name="theme-color"]');
-  if (themeColor) {
-    themeColor.setAttribute("content", theme === "light" ? "#F6F7F9" : "#0E0E0F");
-  }
-
-  if (persist) localStorage.setItem(themeStorageKey, theme);
-  updateThemeControl(theme);
-}
-
-function wireThemeButton() {
-  const toggle = document.getElementById("theme-toggle");
-  toggle?.addEventListener("click", () => {
-    const nextTheme = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
-    applyTheme(nextTheme, true);
-  });
-}
-
-window.matchMedia("(prefers-color-scheme: light)").addEventListener?.("change", (event) => {
-  if (!localStorage.getItem(themeStorageKey)) {
-    applyTheme(event.matches ? "light" : "dark");
-  }
-});
-
-// ————— helpers —————
-function setActiveNav() {
-  const here = location.pathname.split("/").pop() || "index.html";
-  document.querySelectorAll(".main-nav a").forEach((a) => {
-    const href = a.getAttribute("href");
-    a.classList.toggle("active", href === here);
-  });
-}
-
-function setLanguage(lang) {
-  currentLang = lang;
-  localStorage.setItem("lang", lang);
-  document.documentElement.lang = lang;
-
-  // title + footer
-  document.title = langData[lang].title;
-  const footer = document.querySelector("footer");
-  if (footer) footer.textContent = langData[lang].footer;
-
-  // 🔤 имя в заголовке (перевод)
-  const nameEl = document.getElementById("name");
-  if (nameEl) {
-    nameEl.textContent = lang === "ru" ? "Дмитрий Сейцман" : "Dmitrii Seitsman";
-  }
-
-  // активные языковые кнопки
-  const btnRu = document.getElementById("btn-ru");
-  const btnEn = document.getElementById("btn-en");
-  if (btnRu && btnEn) {
-    btnRu.classList.toggle("active", lang === "ru");
-    btnEn.classList.toggle("active", lang === "en");
-  }
-
-  // перевод пунктов меню по data-атрибутам
-  document.querySelectorAll(".main-nav a").forEach((link) => {
-    const text = link.getAttribute(`data-${lang}`);
-    if (text) link.textContent = text;
-  });
-
-  updateThemeControl(document.documentElement.dataset.theme || getPreferredTheme());
-
-  // оповестим страницы, чтобы они обновили свой локальный текст
-  document.dispatchEvent(new CustomEvent("langchange", { detail: { lang } }));
-}
-
-function initMobileMenu() {
-  const toggle = document.querySelector(".menu-toggle");
-  const nav = document.querySelector(".main-nav");
-  const overlay = document.getElementById("nav-overlay");
-  if (!toggle || !nav) return;
-
-  const openMenu = () => {
-    nav.classList.add("open");
-    document.body.classList.add("menu-open");
-    overlay?.classList.add("active");
-    toggle.setAttribute("aria-expanded", "true");
-  };
-
-  const closeMenu = () => {
-    nav.classList.remove("open");
-    document.body.classList.remove("menu-open");
-    overlay?.classList.remove("active");
-    toggle.setAttribute("aria-expanded", "false");
-  };
-
-  toggle.addEventListener("click", () => {
-    const isOpen = nav.classList.contains("open");
-    isOpen ? closeMenu() : openMenu();
-  });
-
-  overlay?.addEventListener("click", closeMenu);
-
-  nav.addEventListener("click", (e) => {
-    if (e.target.closest("a")) closeMenu();
-  });
-
-  const mq = window.matchMedia("(min-width: 769px)");
-  if (mq.addEventListener) {
-    mq.addEventListener("change", (e) => e.matches && closeMenu());
-  } else if (mq.addListener) {
-    mq.addListener((e) => e.matches && closeMenu());
-  }
-}
-
-function wireLangButtons() {
-  const btnRu = document.getElementById("btn-ru");
-  const btnEn = document.getElementById("btn-en");
-  btnRu?.addEventListener("click", () => setLanguage("ru"));
-  btnEn?.addEventListener("click", () => setLanguage("en"));
-}
-
-// ————— безопасная загрузка header —————
-async function ensureHeaderLoaded() {
-  if (document.querySelector("header.site-header")) return;
-
-  const host = document.createElement("div");
-  document.body.insertBefore(host, document.body.firstChild);
-
+(() => {
+  const root = document.documentElement;
+  const $ = (selector) => document.querySelector(selector);
+  const all = (selector) => document.querySelectorAll(selector);
+  const system = matchMedia("(prefers-color-scheme: dark)");
+  let manualTheme = false;
   try {
-    const res = await fetch("/header.html", { cache: "no-store" });
-
-    // GitHub Pages иногда отдаёт "opaque" (без .ok)
-    if (!res.ok && res.type !== "opaque") {
-      throw new Error(`Header fetch failed: ${res.status}`);
-    }
-
-    const html = await res.text();
-    if (!html.trim()) {
-      throw new Error("Header file is empty or not loaded");
-    }
-
-    host.innerHTML = html;
-  } catch (err) {
-    console.warn("Header not loaded:", err);
+    manualTheme = ["dark", "light"].includes(localStorage.getItem("theme"));
+  } catch {}
+  function remember(key, value) {
+    try {
+      localStorage.setItem(key, value);
+    } catch {}
   }
-}
-
-// ————— bootstrap —————
-document.addEventListener("DOMContentLoaded", async () => {
-  applyTheme(document.documentElement.dataset.theme || getPreferredTheme());
-  await ensureHeaderLoaded();  // загрузим общий header, если его нет
-  wireLangButtons();           // обработчики RU/EN
-  wireThemeButton();           // светлая / тёмная тема
-  initMobileMenu();            // бургер
-  setActiveNav();              // подсветка текущей страницы
-  setLanguage(currentLang);    // применим язык (title, footer, имя, меню)
-});
+  function applyTheme(mode) {
+    root.dataset.theme = mode;
+    $('meta[name="theme-color"]')?.setAttribute(
+      "content",
+      getComputedStyle(root).getPropertyValue("--bg").trim(),
+    );
+    all("[data-mode]").forEach((button) =>
+      button.setAttribute("aria-pressed", button.dataset.mode === mode),
+    );
+  }
+  system.addEventListener("change", (event) => {
+    if (!manualTheme) applyTheme(event.matches ? "dark" : "light");
+  });
+  function translate(container) {
+    const lang = root.lang;
+    container.querySelectorAll("[data-en]").forEach((element) => {
+      element.dataset.ru ??= element.textContent.trim();
+      element.textContent = element.dataset[lang];
+    });
+    container.querySelectorAll("[data-label]").forEach((button) => {
+      button.dataset.ru ??= button.title;
+      button.title = lang === "en" ? button.dataset.label : button.dataset.ru;
+      button.setAttribute("aria-label", button.title);
+    });
+    container
+      .querySelectorAll(".lang button")
+      .forEach((button) =>
+        button.setAttribute("aria-pressed", button.lang === lang),
+      );
+  }
+  function applyLanguage(lang) {
+    root.lang = lang;
+    const en = lang === "en";
+    const name = en ? "Dmitrii Seitsman" : "Дмитрий Сейцман";
+    translate(document);
+    if ($(".home-page")) {
+      document.title =
+        name + (en ? " — iOS & Web Developer" : " — iOS и веб-разработчик");
+      $(".portrait img").alt = name;
+      all(".hardware img").forEach((img) => {
+        img.src = img
+          .getAttribute("src")
+          .replace(/_(ru|en)\.webp$/, "_" + lang + ".webp");
+      });
+      all("#diploma-link, .diploma").forEach(
+        (link) => (link.href = "diplomas/diploma_" + lang + ".pdf"),
+      );
+      const preview = $("#diploma-preview");
+      preview.alt = en
+        ? "Yandex Practicum certificate"
+        : "Диплом Яндекс Практикума";
+      preview.height = en ? 572 : 681;
+      preview.src = "diplomas/diploma_" + lang + "_preview.jpg";
+    }
+    $("#footer").textContent = "© " + new Date().getFullYear() + " " + name;
+    $(".portfolio-tabs")?.setAttribute(
+      "aria-label",
+      en ? "Platform" : "Платформа",
+    );
+    $(".services-tabs")?.setAttribute(
+      "aria-label",
+      en ? "Service type" : "Направление",
+    );
+    document.dispatchEvent(new CustomEvent("langchange", { detail: { lang } }));
+  }
+  async function header() {
+    const host = document.createElement("div");
+    host.className = "header-slot";
+    document.body.prepend(host);
+    try {
+      const response = await fetch("/header.html", { cache: "no-cache" });
+      if (!response.ok) throw Error(response.status);
+      host.innerHTML = await response.text();
+      if (!$("#navigation")) throw Error("Missing navigation");
+    } catch (error) {
+      console.warn("Header unavailable", error);
+      host.innerHTML =
+        '<header class="site-header"><a href="/">DS.</a><a href="/portfolio.html" data-en="Portfolio">Портфолио</a><a href="/services.html" data-en="Services">Услуги</a><a href="/contacts.html" data-en="Contact">Контакты</a></header>';
+      translate(host);
+      return;
+    }
+    const page = $(".case-main")
+      ? "portfolio.html"
+      : location.pathname.split("/").pop() || "index.html";
+    all("#navigation a").forEach((link) => {
+      if (link.getAttribute("href") === page)
+        link.setAttribute("aria-current", $(".case-main") ? "true" : "page");
+    });
+    translate(host);
+    applyTheme(root.dataset.theme);
+    all("[data-mode]").forEach((button) =>
+      button.addEventListener("click", () => {
+        manualTheme = true;
+        remember("theme", button.dataset.mode);
+        applyTheme(button.dataset.mode);
+      }),
+    );
+    all(".lang button").forEach((button) =>
+      button.addEventListener("click", () => {
+        remember("lang", button.lang);
+        applyLanguage(button.lang);
+      }),
+    );
+    const toggle = $("#menu"),
+      nav = $("#navigation");
+    function menu(open) {
+      nav.classList.toggle("open", open);
+      toggle.setAttribute("aria-expanded", open);
+      if (open) nav.querySelector("a").focus();
+    }
+    toggle.addEventListener("click", () =>
+      menu(!nav.classList.contains("open")),
+    );
+    document.addEventListener("click", (event) => {
+      if (!toggle.contains(event.target)) menu(false);
+    });
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape" && nav.classList.contains("open")) {
+        menu(false);
+        toggle.focus();
+      }
+    });
+    host.addEventListener("focusout", (event) => {
+      if (event.relatedTarget && !host.contains(event.relatedTarget))
+        menu(false);
+    });
+    matchMedia("(max-width:760px)").addEventListener("change", () =>
+      menu(false),
+    );
+  }
+  function motion() {
+    if (!("IntersectionObserver" in window)) return;
+    const reduce = matchMedia("(prefers-reduced-motion: reduce)");
+    const observer = new IntersectionObserver((entries) => {
+      for (const { target, isIntersecting } of entries) {
+        if (target.classList.contains("waves")) {
+          target.classList.toggle("moving", isIntersecting);
+        } else if (isIntersecting) {
+          observer.unobserve(target);
+          if (!reduce.matches && !target.matches(":focus-within")) {
+            const finish = () => target.classList.remove("arrive");
+            target.addEventListener("animationend", finish, { once: true });
+            target.addEventListener("animationcancel", finish, { once: true });
+            target.classList.add("arrive");
+          }
+        }
+      }
+    });
+    if ($(".waves")) observer.observe($(".waves"));
+    all(
+      ".project, .about, .education, .project-card, .case-section, .case-gallery-shot, .case-project-nav, .contact-card, .services-table-wrap, .note",
+    ).forEach((element) => {
+      if (
+        element.getBoundingClientRect().top >= innerHeight ||
+        !element.getClientRects().length
+      )
+        observer.observe(element);
+    });
+  }
+  document.addEventListener("DOMContentLoaded", () => {
+    header();
+    applyLanguage(root.lang);
+    motion();
+    all(".services-tabs,.portfolio-tabs").forEach((group) => {
+      function sync() {
+        group
+          .querySelectorAll("button")
+          .forEach((b) =>
+            b.setAttribute("aria-pressed", b.classList.contains("is-active")),
+          );
+      }
+      sync();
+      group.addEventListener("click", sync);
+    });
+  });
+})();
