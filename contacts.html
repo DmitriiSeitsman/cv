@@ -1,280 +1,225 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ru">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Контакты — Дмитрий Сейцман</title>
-    <meta
-      name="description"
-      content="Контакты Dmitrii Seitsman — iOS Developer. Связь по email, Telegram и GitHub для обсуждения iOS-проектов на Swift."
-    />
-    <meta
-      name="keywords"
-      content="контакты iOS разработчика, iOS Developer contacts, Swift developer, Dmitrii Seitsman, Telegram, GitHub"
-    />
-    <meta name="author" content="Dmitrii Seitsman" />
-    <meta name="robots" content="index, follow" />
-    <meta name="theme-color" content="#0E0E0F" />
-    <script src="theme-init.js"></script>
-    <link
-      rel="alternate"
-      href="https://seitsman.com/contacts.html"
-      hreflang="ru"
-    />
-    <link
-      rel="alternate"
-      href="https://seitsman.com/contacts.html"
-      hreflang="en"
-    />
-    <link
-      rel="alternate"
-      href="https://seitsman.com/contacts.html"
-      hreflang="x-default"
-    />
-    <link rel="canonical" href="https://seitsman.com/contacts.html" />
-    <meta property="og:locale" content="ru_RU" />
-    <meta
-      property="og:title"
-      content="Контакты — Dmitrii Seitsman | iOS Developer"
-    />
-    <meta
-      property="og:description"
-      content="Связаться с iOS Developer Dmitrii Seitsman: email, Telegram, GitHub."
-    />
-    <meta
-      property="og:image"
-      content="https://seitsman.com/images/preview.png"
-    />
-    <meta property="og:url" content="https://seitsman.com/contacts.html" />
-    <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="Dmitrii Seitsman Portfolio" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Contacts — Dmitrii Seitsman" />
-    <meta
-      name="twitter:description"
-      content="Get in touch with Dmitrii Seitsman, iOS Developer."
-    />
-    <meta
-      name="twitter:image"
-      content="https://seitsman.com/images/preview.png"
-    />
-    <link
-      rel="icon"
-      type="image/png"
-      sizes="32x32"
-      href="/images/favicon-32.png"
-    />
-    <link rel="apple-touch-icon" href="/images/apple-touch-icon.png" />
-    <link rel="stylesheet" href="style.css" />
-  </head>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Контакты — Дмитрий Сейцман</title>
+  <meta name="description" content="Контакты Dmitrii Seitsman — iOS Developer. Связь по email, Telegram и GitHub для обсуждения iOS-проектов на Swift." />
+  <meta name="keywords" content="контакты iOS разработчика, iOS Developer contacts, Swift developer, Dmitrii Seitsman, Telegram, GitHub" />
+  <meta name="author" content="Dmitrii Seitsman" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#0E0E0F" />
+  <script src="theme-init.js"></script>
+  <link rel="alternate" href="https://seitsman.com/contacts.html" hreflang="ru" />
+  <link rel="alternate" href="https://seitsman.com/contacts.html" hreflang="en" />
+  <link rel="alternate" href="https://seitsman.com/contacts.html" hreflang="x-default" />
+  <link rel="canonical" href="https://seitsman.com/contacts.html" />
+  <meta property="og:locale" content="ru_RU" />
+  <meta property="og:title" content="Контакты — Dmitrii Seitsman | iOS Developer" />
+  <meta property="og:description" content="Связаться с iOS Developer Dmitrii Seitsman: email, Telegram, GitHub." />
+  <meta property="og:image" content="https://seitsman.com/images/preview.png" />
+  <meta property="og:url" content="https://seitsman.com/contacts.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Dmitrii Seitsman Portfolio" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Contacts — Dmitrii Seitsman" />
+  <meta name="twitter:description" content="Get in touch with Dmitrii Seitsman, iOS Developer." />
+  <meta name="twitter:image" content="https://seitsman.com/images/preview.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32.png" />
+  <link rel="apple-touch-icon" href="/images/apple-touch-icon.png" />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    /* === Контейнер секции (в едином стиле со страницами) === */
+    .contact-section {
+      max-width: 900px;
+      margin: 80px auto;
+      padding: 40px;
+      text-align: center;
+      animation: fadeSlideIn 1s ease-out forwards;
+    }
 
-  <body>
-    <!-- 💡 header.html подгружается через scripts.js -->
+    /* === Подзаголовок (пульсирующий белый, как h2 на других страницах) === */
+    .contact-section h2 {
+      color: #fff;
+      font-size: 1.8rem;
+      font-weight: 700;
+      margin-bottom: 30px;
+      text-shadow:
+        0 0 6px rgba(111,168,255,0.4),
+        0 0 12px rgba(111,168,255,0.3);
+      animation: h2Pulse 3s ease-in-out infinite;
+    }
 
-    <main>
-      <section class="contact-section">
-        <div class="role" data-en="Contact">Контакты</div>
-        <h1 id="contact-title">Связаться со мной</h1>
+    /* === Контейнер с карточками === */
+    .contact-list {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
 
-        <p
-          class="tagline"
-          data-en="Tell me what you’re building, where you are in the process and when you’d like to launch."
-        >
-          Расскажите, что хотите создать, на каком этапе проект и когда
-          планируете запуск.
-        </p>
-        <div class="contact-list">
-          <div class="contact-card" id="email-card">
-            <svg
-              aria-hidden="true"
-              width="28"
-              height="28"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="1.6"
-              stroke-linejoin="round"
-            >
-              <rect x="2" y="4" width="20" height="16" rx="3" />
-              <path d="m3 6 9 7 9-7" /></svg
-            ><span id="email-label">Почта:</span>
-            <a href="#" id="email-link">Написать письмо</a>
-          </div>
+    /* === Каждая карточка === */
+    .contact-card {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 10px;
+      padding: 18px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: var(--text-primary);
+      font-size: 1.1rem;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+      transition: transform 0.2s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+    }
 
-          <div class="contact-card" id="telegram-card">
-            <svg
-              aria-hidden="true"
-              width="28"
-              height="28"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="1.6"
-              stroke-linejoin="round"
-            >
-              <path d="M21 3 2 11l7 3 3 7 9-18ZM9 14 21 3" /></svg
-            ><span id="telegram-label">Телеграм:</span>
-            <a href="#" id="telegram-link">Открыть чат</a>
-          </div>
+    /* === Светящийся эффект при наведении на карточку === */
+    .contact-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 0 20px rgba(255, 255, 255, 0.2);
+      border-color: rgba(255, 255, 255, 0.25);
+    }
 
-          <div class="contact-card" id="github-card">
-            <svg
-              aria-hidden="true"
-              width="28"
-              height="28"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="1.6"
-              stroke-linejoin="round"
-            >
-              <path d="m7 6-6 6 6 6m10-12 6 6-6 6M14 3l-4 18" /></svg
-            ><span id="github-label">GitHub:</span>
-            <a href="#" id="github-link">Посмотреть профиль</a>
-          </div>
+    /* === Содержимое карточки === */
+    .contact-card span {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 600;
+    }
+
+    .contact-card a {
+      color: var(--type);
+      text-decoration: none;
+      font-weight: 500;
+      transition: text-shadow 0.3s ease, opacity 0.3s ease;
+    }
+
+    .contact-card a:hover {
+      opacity: 0.9;
+      text-shadow: 0 0 8px rgba(187,134,252,0.6);
+    }
+
+    /* === Мобильная адаптация === */
+    @media (max-width: 768px) {
+      .contact-section {
+        margin: 40px 16px;
+        padding: 30px 20px;
+      }
+
+      .contact-list {
+        gap: 16px;
+      }
+
+      .contact-card {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 16px 18px;
+        gap: 6px;
+        font-size: 1rem;
+      }
+
+      .contact-card span {
+        font-size: 1rem;
+      }
+
+      .contact-section h2 {
+        font-size: 1.6rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- 💡 header.html подгружается через scripts.js -->
+
+  <main>
+    <section class="contact-section">
+      <h2 id="contact-title">Связаться со мной</h2>
+
+      <div class="contact-list">
+        <div class="contact-card" id="email-card">
+          <span id="email-label">Почта:</span>
+          <a href="#" id="email-link">Написать письмо</a>
         </div>
-      </section>
-    </main>
 
-    <footer id="footer"></footer>
+        <div class="contact-card" id="telegram-card">
+          <span id="telegram-label">Телеграм:</span>
+          <a href="#" id="telegram-link">Открыть чат</a>
+        </div>
 
-    <script src="scripts.js"></script>
-    <script>
-      const pageLang = {
-        ru: {
-          title: "Контакты — Дмитрий Сейцман",
-          contactTitle: "Связаться со мной",
-          emailLabel: "Почта",
-          telegramLabel: "Телеграм",
-          githubLabel: "GitHub",
-          emailText: "Написать письмо",
-          telegramText: "Открыть чат",
-          githubText: "Посмотреть профиль",
-        },
-        en: {
-          title: "Contact — Dmitrii Seitsman",
-          contactTitle: "Get in touch",
-          emailLabel: "Email",
-          telegramLabel: "Telegram",
-          githubLabel: "GitHub",
-          emailText: "Send an email",
-          telegramText: "Message on Telegram",
-          githubText: "View GitHub profile",
-        },
-      };
+        <div class="contact-card" id="github-card">
+          <span id="github-label">GitHub:</span>
+          <a href="#" id="github-link">Посмотреть профиль</a>
+        </div>
+      </div>
+    </section>
+  </main>
 
-      const hidden = {
-        email: [
-          "s",
-          "e",
-          "y",
-          "t",
-          "s",
-          "m",
-          "a",
-          "n",
-          "@",
-          "g",
-          "m",
-          "a",
-          "i",
-          "l",
-          ".",
-          "c",
-          "o",
-          "m",
-        ].join(""),
-        telegram: [
-          "h",
-          "t",
-          "t",
-          "p",
-          "s",
-          ":",
-          "/",
-          "/",
-          "t",
-          ".",
-          "m",
-          "e",
-          "/",
-          "d",
-          "s",
-          "e",
-          "i",
-          "t",
-          "s",
-          "m",
-          "a",
-          "n",
-        ].join(""),
-        github: [
-          "h",
-          "t",
-          "t",
-          "p",
-          "s",
-          ":",
-          "/",
-          "/",
-          "g",
-          "i",
-          "t",
-          "h",
-          "u",
-          "b",
-          ".",
-          "c",
-          "o",
-          "m",
-          "/",
-          "D",
-          "m",
-          "i",
-          "t",
-          "r",
-          "i",
-          "i",
-          "S",
-          "e",
-          "i",
-          "t",
-          "s",
-          "m",
-          "a",
-          "n",
-        ].join(""),
-      };
+  <footer id="footer">© 2025 Дмитрий Сейцман. Сайт создан на чистом HTML, JS и немного нейросетей.</footer>
 
-      const emailLink = document.getElementById("email-link");
-      const telegramLink = document.getElementById("telegram-link");
-      const githubLink = document.getElementById("github-link");
-
-      emailLink.href = "mailto:" + hidden.email;
-      telegramLink.href = hidden.telegram;
-      githubLink.href = hidden.github;
-      for (const link of [telegramLink, githubLink]) {
-        link.target = "_blank";
-        link.rel = "noopener noreferrer";
+  <script src="scripts.js"></script>
+  <script>
+    const pageLang = {
+      ru: {
+        title: "Контакты — Дмитрий Сейцман",
+        contactTitle: "Связаться со мной",
+        emailLabel: "Почта:",
+        telegramLabel: "Телеграм:",
+        githubLabel: "GitHub:",
+        emailText: "Написать письмо",
+        telegramText: "Открыть чат",
+        githubText: "Посмотреть профиль"
+      },
+      en: {
+        title: "Contact — Dmitrii Seitsman",
+        contactTitle: "Get in touch",
+        emailLabel: "Email:",
+        telegramLabel: "Telegram:",
+        githubLabel: "GitHub:",
+        emailText: "Send an email",
+        telegramText: "Message on Telegram",
+        githubText: "View GitHub profile"
       }
+    };
 
-      function applyPageLang(lang) {
-        const t = pageLang[lang];
-        document.title = t.title;
-        document.getElementById("contact-title").textContent = t.contactTitle;
-        document.getElementById("email-label").textContent = t.emailLabel;
-        document.getElementById("telegram-label").textContent = t.telegramLabel;
-        document.getElementById("github-label").textContent = t.githubLabel;
-        emailLink.textContent = t.emailText;
-        telegramLink.textContent = t.telegramText;
-        githubLink.textContent = t.githubText;
-      }
+    const hidden = {
+      email: ["s","e","y","t","s","m","a","n","@","g","m","a","i","l",".","c","o","m"].join(""),
+      telegram: ["h","t","t","p","s",":","/","/","t",".","m","e","/","d","s","e","i","t","s","m","a","n"].join(""),
+      github: ["h","t","t","p","s",":","/","/","g","i","t","h","u","b",".","c","o","m","/","D","m","i","t","r","i","i","S","e","i","t","s","m","a","n"].join("")
+    };
 
-      const initial = document.documentElement.lang;
-      applyPageLang(initial);
-      document.addEventListener("langchange", (e) =>
-        applyPageLang(e.detail.lang),
-      );
-    </script>
-  </body>
+    const emailLink = document.getElementById("email-link");
+    const telegramLink = document.getElementById("telegram-link");
+    const githubLink = document.getElementById("github-link");
+
+    emailLink.addEventListener("click", e => {
+      e.preventDefault();
+      window.location.href = `mailto:${hidden.email}`;
+    });
+    telegramLink.addEventListener("click", e => {
+      e.preventDefault();
+      window.open(hidden.telegram, "_blank");
+    });
+    githubLink.addEventListener("click", e => {
+      e.preventDefault();
+      window.open(hidden.github, "_blank");
+    });
+
+    function applyPageLang(lang) {
+      const t = pageLang[lang];
+      document.title = t.title;
+      document.getElementById("contact-title").textContent = t.contactTitle;
+      document.getElementById("email-label").textContent = t.emailLabel;
+      document.getElementById("telegram-label").textContent = t.telegramLabel;
+      document.getElementById("github-label").textContent = t.githubLabel;
+      emailLink.textContent = t.emailText;
+      telegramLink.textContent = t.telegramText;
+      githubLink.textContent = t.githubText;
+    }
+
+    const initial = localStorage.getItem("lang") || "ru";
+    applyPageLang(initial);
+    document.addEventListener("langchange", e => applyPageLang(e.detail.lang));
+  </script>
+</body>
 </html>

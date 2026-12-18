@@ -48,7 +48,35 @@
   <link rel="apple-touch-icon" href="/images/apple-touch-icon.png" />
   <link rel="stylesheet" href="style.css" />
 
-
+  <style>
+    .portfolio-tabs {
+      display: flex;
+      gap: 8px;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin: 22px 0 34px;
+    }
+    .portfolio-tab {
+      padding: 9px 20px;
+      border-radius: 999px;
+      border: 1px solid rgba(255,255,255,0.14);
+      background: rgba(255,255,255,0.04);
+      color: var(--text-secondary, rgba(255,255,255,0.75));
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.18s ease, border-color 0.18s ease, color 0.18s ease;
+    }
+    .portfolio-tab:hover {
+      background: rgba(255,255,255,0.08);
+      border-color: rgba(255,255,255,0.22);
+    }
+    .portfolio-tab.is-active {
+      background: linear-gradient(135deg, #ff8a5c, #ff5f9e);
+      border-color: transparent;
+      color: #fff;
+    }
+  </style>
 
 </head>
 
@@ -56,14 +84,14 @@
   <main class="portfolio-page">
     <section id="portfolio">
       <header class="portfolio-intro">
-        <p class="role" id="portfolio-eyebrow">Избранные работы</p>
-        <h1 id="portfolio-title">Портфолио</h1>
+        <p class="portfolio-eyebrow" id="portfolio-eyebrow">Избранные работы</p>
+        <h2 id="portfolio-title">Портфолио</h2>
         <p class="tagline" id="portfolio-tagline">
-          Приложения для iOS, сайты и веб-сервисы. В каждом проекте показываю интерфейс и рассказываю, как он устроен.
+          iOS-приложения на Swift и веб-проекты на React/TypeScript — от простых учебных до продвинутых pet-apps с архитектурой и backend'ом.
         </p>
       </header>
 
-      <div class="portfolio-tabs" role="group" aria-label="Платформа">
+      <div class="portfolio-tabs" role="tablist" aria-label="Платформа">
         <button class="portfolio-tab is-active" type="button" data-platform-filter="all" id="tab-all">Все</button>
         <button class="portfolio-tab" type="button" data-platform-filter="ios" id="tab-ios">iOS</button>
         <button class="portfolio-tab" type="button" data-platform-filter="web" id="tab-web">Web</button>
@@ -210,7 +238,7 @@
     </section>
   </main>
 
-  <footer id="footer"></footer>
+  <footer id="footer">© 2025 Дмитрий Сейцман. Сайт создан на чистом HTML, JS и немного нейросетей.</footer>
 
   <script src="scripts.js"></script>
   <script>
@@ -219,7 +247,7 @@
         title: "Портфолио — Дмитрий Сейцман",
         eyebrow: "Избранные работы",
         portfolioTitle: "Портфолио",
-        portfolioTagline: "Приложения для iOS, сайты и веб-сервисы. В каждом проекте показываю интерфейс и рассказываю, как он устроен.",
+        portfolioTagline: "iOS-приложения на Swift и веб-проекты на React/TypeScript — от простых учебных до продвинутых pet-apps с архитектурой и backend'ом.",
         detailLink: "Подробнее",
         technologiesLabel: "Технологии",
         tabs: { all: "Все", ios: "iOS", web: "Web" }
@@ -228,7 +256,7 @@
         title: "Portfolio — Dmitrii Seitsman",
         eyebrow: "Selected work",
         portfolioTitle: "Portfolio",
-        portfolioTagline: "Explore my iOS apps, websites and web services, from the interface to the code behind it.",
+        portfolioTagline: "iOS apps built with Swift and web projects built with React/TypeScript — from study apps to advanced pet projects with architecture and backend.",
         detailLink: "View case",
         technologiesLabel: "Technologies",
         tabs: { all: "All", ios: "iOS", web: "Web" }
@@ -282,7 +310,7 @@
       });
     });
 
-    const initial = document.documentElement.lang;
+    const initial = localStorage.getItem("lang") || "ru";
     applyPageLang(initial);
     applyPlatformFilter("all");
     document.addEventListener("langchange", (e) => applyPageLang(e.detail.lang));
