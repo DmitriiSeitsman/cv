@@ -1,0 +1,510 @@
+---
+---
+
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title data-en="AMHelper — Dmitrii Seitsman">
+      AMHelper — Дмитрий Сейцман
+    </title>
+    <meta
+      name="description"
+      content="AMHelper для альянсов Travian. Web-приложение на React, iOS-клиент на SwiftUI, бэкенд на Fastify и PostgreSQL, админ-панель."
+    />
+    <meta name="theme-color" content="#fcfcfd" />
+    <script src="/assets/theme-init.js?v={{ site.time | date: '%s' }}"></script>
+    <link rel="canonical" href="https://seitsman.com/AMHelper.html" />
+    <meta property="og:url" content="https://seitsman.com/AMHelper.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="AMHelper — Дмитрий Сейцман" />
+    <meta
+      property="og:description"
+      content="AMHelper для альянсов Travian. Web-приложение на React, iOS-клиент на SwiftUI, бэкенд на Fastify и PostgreSQL, админ-панель."
+    />
+    <meta
+      property="og:image"
+      content="https://seitsman.com/images/og/amhelper.jpg"
+    />
+    <meta property="og:image:width" content="1700" />
+    <meta property="og:image:height" content="981" />
+    <meta property="og:image:alt" content="Главная страница amhelper.pro" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="AMHelper — Дмитрий Сейцман" />
+    <meta
+      name="twitter:description"
+      content="AMHelper для альянсов Travian. Web-приложение на React, iOS-клиент на SwiftUI, бэкенд на Fastify и PostgreSQL, админ-панель."
+    />
+    <meta
+      name="twitter:image"
+      content="https://seitsman.com/images/og/amhelper.jpg"
+    />
+    <link rel="icon" href="/images/favicon-32.png" />
+    <link rel="apple-touch-icon" href="/images/apple-touch-icon.png" />
+    <link
+      rel="stylesheet"
+      href="/assets/style.css?v={{ site.time | date: '%s' }}"
+    />
+    <link
+      rel="stylesheet"
+      href="/assets/case-study.css?v={{ site.time | date: '%s' }}"
+    />
+    <link
+      rel="stylesheet"
+      href="/assets/amhelper.css?v={{ site.time | date: '%s' }}"
+    />
+  </head>
+  <body>
+    <main class="case-main amh">
+      <a href="portfolio.html" class="case-back" data-en="← All projects"
+        >← Все проекты</a
+      >
+      <section class="case-hero">
+        <div class="case-hero-copy">
+          <div class="case-eyebrow">
+            <img
+              width="40"
+              height="40"
+              alt=""
+              src="/images/amhelper/icon.svg"
+            />Web · iOS · Backend
+          </div>
+          <h1 class="case-title">AMHelper</h1>
+          <p
+            class="case-summary"
+            data-en="When a village comes under attack in Travian, every minute counts. I built AMHelper so an alliance can see who can get there in time and how many reinforcements are still needed."
+          >
+            Когда на деревню в Travian идёт атака, важна каждая минута. Я создал
+            AMHelper, чтобы союзники сразу видели, кто успеет прийти на помощь и
+            сколько подкреплений ещё нужно.
+          </p>
+          <div class="case-actions">
+            <a
+              class="case-action case-action-primary"
+              href="https://amhelper.pro/demo/"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-en="Try the demo ↗"
+              >Попробовать демо ↗</a
+            >
+            <a
+              class="case-action case-action-secondary"
+              href="https://amhelper.pro/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >amhelper.pro ↗</a
+            >
+          </div>
+        </div>
+        <button
+          class="amh-cover"
+          title="Увеличить экран альянса в Web"
+          data-label="Enlarge the Web alliance screen"
+        >
+          <span class="amh-art"
+            ><img
+              src="/images/amhelper/alliance_ru.webp"
+              data-ru-src="/images/amhelper/alliance_ru.webp"
+              data-en-src="/images/amhelper/alliance_en.webp"
+              width="1547"
+              height="978"
+              alt=""
+              loading="eager" /><img
+              src="/images/amhelper/mobile_ru.webp"
+              data-ru-src="/images/amhelper/mobile_ru.webp"
+              data-en-src="/images/amhelper/mobile_en.webp"
+              width="780"
+              height="1688"
+              alt=""
+              loading="eager"
+          /></span>
+        </button>
+      </section>
+      <nav
+        class="amh-links"
+        title="Разделы проекта"
+        data-label="Project sections"
+      >
+        <a href="#screens" data-en="Screenshots">Скриншоты</a
+        ><a href="#web">Web</a><a href="#ios">iOS</a
+        ><a href="#backend" data-en="Backend">Бэкенд</a
+        ><a href="#admin" data-en="Admin panel">Админ-панель</a>
+      </nav>
+      <section id="screens" class="case-section">
+        <div class="case-section-heading">
+          <p class="case-section-index">01 / Web</p>
+          <h2 data-en="Site and app">Сайт и приложение</h2>
+          <div class="amh-options">
+            <button aria-pressed="true" data-en="Landing page">
+              Главная сайта</button
+            ><button aria-pressed="false" data-en="Alliance">Альянс</button
+            ><button aria-pressed="false" data-en="Reinforcements">
+              Подкрепление</button
+            ><button aria-pressed="false" data-en="Travel time">
+              Время в пути</button
+            ><button aria-pressed="false" data-en="Alliance chat">
+              Чат альянса</button
+            ><button aria-pressed="false" data-en="Mobile Web">
+              Мобильный Web
+            </button>
+          </div>
+        </div>
+        <div class="amh-slides" aria-live="polite">
+          <figure data-screen="site">
+            <button
+              title="Увеличить · Главная сайта"
+              data-label="Enlarge · Landing page"
+            >
+              <img
+                src="/images/amhelper/site_ru.webp"
+                data-ru-src="/images/amhelper/site_ru.webp"
+                data-en-src="/images/amhelper/site_en.webp"
+                width="1700"
+                height="981"
+                alt="Главная сайта"
+                loading="lazy"
+              /><span aria-hidden="true">⤢</span>
+            </button>
+            <figcaption>
+              <b>01 / 06</b
+              ><span
+                data-en="The amhelper.pro landing page shows an incoming attack with a live countdown."
+                >На сайте amhelper.pro показан разбор атаки с таймером до
+                прибытия войск.</span
+              >
+            </figcaption>
+          </figure>
+          <figure hidden data-screen="alliance">
+            <button title="Увеличить · Альянс" data-label="Enlarge · Alliance">
+              <img
+                src="/images/amhelper/alliance_ru.webp"
+                data-ru-src="/images/amhelper/alliance_ru.webp"
+                data-en-src="/images/amhelper/alliance_en.webp"
+                width="1547"
+                height="978"
+                alt="Альянс"
+                loading="lazy"
+              /><span aria-hidden="true">⤢</span>
+            </button>
+            <figcaption>
+              <b>02 / 06</b
+              ><span
+                data-en="The Northwind demo alliance brings attack reports, requests and the roster together."
+                >В демоальянсе Northwind видны отчёты об атаках, запросы и
+                состав команды.</span
+              >
+            </figcaption>
+          </figure>
+          <figure hidden data-screen="requests">
+            <button
+              title="Увеличить · Подкрепление"
+              data-label="Enlarge · Reinforcements"
+            >
+              <img
+                src="/images/amhelper/requests_ru.webp"
+                data-ru-src="/images/amhelper/requests_ru.webp"
+                data-en-src="/images/amhelper/requests_en.webp"
+                width="1547"
+                height="978"
+                alt="Подкрепление"
+                loading="lazy"
+              /><span aria-hidden="true">⤢</span>
+            </button>
+            <figcaption>
+              <b>03 / 06</b
+              ><span
+                data-en="Allies have sent 7,400 of the 12,000 troops needed. That leaves 4,600 to go."
+                >Союзники уже отправили 7 400 из 12 000 воинов. До цели осталось
+                собрать 4 600.</span
+              >
+            </figcaption>
+          </figure>
+          <figure hidden data-screen="coordination">
+            <button
+              title="Увеличить · Время в пути"
+              data-label="Enlarge · Travel time"
+            >
+              <img
+                src="/images/amhelper/coordination_ru.webp"
+                data-ru-src="/images/amhelper/coordination_ru.webp"
+                data-en-src="/images/amhelper/coordination_en.webp"
+                width="1547"
+                height="978"
+                alt="Время в пути"
+                loading="lazy"
+              /><span aria-hidden="true">⤢</span>
+            </button>
+            <figcaption>
+              <b>04 / 06</b
+              ><span
+                data-en="The calculator uses village coordinates, the speed of the slowest unit and travel bonuses."
+                >Симулятор учитывает координаты деревень, скорость самого
+                медленного отряда и бонусы.</span
+              >
+            </figcaption>
+          </figure>
+          <figure hidden data-screen="chat">
+            <button
+              title="Увеличить · Чат альянса"
+              data-label="Enlarge · Alliance chat"
+            >
+              <img
+                src="/images/amhelper/chat_ru.webp"
+                data-ru-src="/images/amhelper/chat_ru.webp"
+                data-en-src="/images/amhelper/chat_en.webp"
+                width="1547"
+                height="978"
+                alt="Чат альянса"
+                loading="lazy"
+              /><span aria-hidden="true">⤢</span>
+            </button>
+            <figcaption>
+              <b>05 / 06</b
+              ><span
+                data-en="In the alliance chat, players compare arrival times and reply to individual messages."
+                >В общем чате участники сверяют время прибытия отрядов и
+                отвечают на конкретные сообщения.</span
+              >
+            </figcaption>
+          </figure>
+          <figure hidden data-screen="mobile">
+            <button
+              title="Увеличить · Мобильный Web"
+              data-label="Enlarge · Mobile Web"
+            >
+              <img
+                src="/images/amhelper/mobile_ru.webp"
+                data-ru-src="/images/amhelper/mobile_ru.webp"
+                data-en-src="/images/amhelper/mobile_en.webp"
+                width="780"
+                height="1688"
+                alt="Мобильный Web"
+                loading="lazy"
+              /><span aria-hidden="true">⤢</span>
+            </button>
+            <figcaption>
+              <b>06 / 06</b
+              ><span data-en="The same conversation in a mobile browser."
+                >Так выглядит тот же чат в браузере на телефоне.</span
+              >
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+      <aside class="amh-example case-section">
+        <div class="case-section-heading">
+          <p class="case-section-index" data-en="Inside the feature">
+            Как это работает
+          </p>
+          <h2 data-en="Who can get there in time?">Кто успеет?</h2>
+        </div>
+        <div class="case-overview-copy">
+          <p
+            data-en="Say an attack lands at 21:47 and reinforcements take 35 minutes. The player has until 21:12 by the game server’s clock, regardless of their local time zone."
+          >
+            Допустим, атака придёт в 21:47, а подкреплению нужно 35 минут на
+            дорогу. Значит, отряд должен выйти не позднее 21:12 по часам
+            игрового мира, в каком бы часовом поясе ни находился игрок.
+          </p>
+          <div class="amh-time">
+            <div><b>21:12</b><span data-en="Send by">Отправить до</span></div>
+            <span data-en="35 min">35 мин</span>
+            <div>
+              <b>21:47</b><span data-en="Attack arrives">Приход атаки</span>
+            </div>
+          </div>
+          <p
+            data-en="For a 30-player alliance the first version could make hundreds of requests. I replaced the loop with one database call. Leaders and officers see the whole alliance, other players only their own villages. Every second the browser removes units that can no longer make it, without querying the server again."
+          >
+            Раньше для такого расчёта в альянсе из 30 игроков могли
+            потребоваться сотни запросов. Я заменил перебор деревень одним
+            вызовом функции базы данных. Лидер и офицеры видят весь альянс,
+            остальные игроки — только свои деревни. Каждую секунду браузер сам
+            убирает из списка отряды, которые уже не успеют.
+          </p>
+        </div>
+      </aside>
+      <section class="case-section" id="web">
+        <div class="case-section-heading">
+          <p class="case-section-index">02 / Web</p>
+          <h2 data-en="From site to chat">От сайта до чата</h2>
+        </div>
+        <div class="case-overview-copy">
+          <p
+            data-en="Visitors can try AMHelper without signing up. I embedded a demo build of the Web app in amhelper.pro. It uses fictional data, so anyone can explore chats, requests and the alliance profile in the same interface players use."
+          >
+            На amhelper.pro можно попробовать сервис без регистрации. Для этого
+            я встроил в сайт демоверсию Web-приложения. Она работает на
+            вымышленных данных, поэтому посетитель может открыть чат, посмотреть
+            заявки и изучить профиль альянса в привычном интерфейсе игрока.
+          </p>
+          <p
+            data-en="I built the public site with HTML, CSS and JavaScript. The app uses React and TypeScript. Players can install it as a PWA, receive Web Push notifications and choose between four languages and two themes."
+          >
+            Сайт я написал на HTML, CSS и JavaScript. Для самого приложения
+            выбрал React и TypeScript. Его можно установить как PWA и получать
+            Web Push. В интерфейсе четыре языка и две темы оформления.
+          </p>
+          <p
+            data-en="If the connection drops while sending a message, the browser keeps the text and photos in an IndexedDB queue. Retries reuse the same message ID. Even if the server received the first attempt but the acknowledgement never arrived, the conversation stays free of duplicates."
+          >
+            Если соединение пропадёт в момент отправки, текст и фотографии
+            останутся в очереди IndexedDB. При повторной отправке клиент
+            использует тот же идентификатор. Даже если сервер уже получил
+            сообщение, а подтверждение потерялось, в чате не появится копия.
+          </p>
+          <ul class="case-tech-list">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>React 19</li>
+            <li>TypeScript</li>
+            <li>Vite</li>
+            <li>Workbox</li>
+            <li>IndexedDB</li>
+          </ul>
+        </div>
+      </section>
+      <section class="case-section" id="ios">
+        <div class="case-section-heading">
+          <p class="case-section-index">03 / iOS</p>
+          <h2 data-en="The iPhone app">Приложение для iPhone</h2>
+        </div>
+        <div class="case-overview-copy">
+          <p
+            data-en="The native iOS client is in development. Players can check their profile, review requests and talk to allies. Tapping a push notification opens the relevant request or conversation directly."
+          >
+            Нативный клиент для iOS находится в разработке. В нём игрок может
+            открыть профиль, проверить заявки и обсудить действия с союзниками.
+            Уведомление о новой заявке или сообщении ведёт сразу к нужному
+            экрану.
+          </p>
+          <p
+            data-en="I built the main screens in SwiftUI. View models hold screen state and use async/await for API calls. For the chat timeline, I embedded a UIKit collection view. When older messages load, the view keeps the current message in place so the reader doesn’t lose their spot."
+          >
+            Основные экраны я собрал на SwiftUI. В модели представления каждого
+            экрана хранится его состояние, а для запросов к API я использую
+            async/await. Для ленты чата встроил UICollectionView из UIKit. При
+            загрузке более ранних сообщений список сохраняет позицию, и игрок
+            продолжает читать с той же строки.
+          </p>
+          <p
+            data-en="All screens share one WebSocket connection. After reconnecting, the app catches up on missed events and retries queued messages. Session credentials are stored in Keychain."
+          >
+            Все экраны используют одно WebSocket-соединение. После разрыва
+            клиент запрашивает пропущенные события и повторяет отправку
+            сообщений из очереди. Данные сессии хранятся в Keychain.
+          </p>
+          <ul class="case-tech-list">
+            <li>Swift</li>
+            <li>SwiftUI</li>
+            <li>UIKit</li>
+            <li>MVVM</li>
+            <li>async/await</li>
+            <li>URLSession</li>
+            <li>Keychain</li>
+            <li>APNs</li>
+          </ul>
+        </div>
+      </section>
+      <section class="case-section" id="backend">
+        <div class="case-section-heading">
+          <p class="case-section-index">04 / Backend</p>
+          <h2 data-en="Shared backend">Общий бэкенд</h2>
+        </div>
+        <div class="case-overview-copy">
+          <p
+            data-en="Web and iOS share a PostgreSQL database. The Fastify API handles authentication, messages and files. PostgREST exposes game data and database functions to the clients. Row-level security policies restrict which records each player can access."
+          >
+            Web и iOS работают с одной базой PostgreSQL. API на Fastify отвечает
+            за авторизацию, переписку и файлы. Через PostgREST клиенты
+            обращаются к игровым данным и вызывают функции базы. Политики RLS
+            определяют, какие записи доступны игроку.
+          </p>
+          <p
+            data-en="For international alliances, I integrated a separate Python translation service. Players see the original message immediately and can translate it on demand or automatically. The server caches translations by language and message version, so editing the original triggers a fresh translation."
+          >
+            Для международных альянсов я подключил отдельный сервис перевода на
+            Python. Игроки сразу получают оригинал сообщения. Перевод можно
+            запросить вручную или включить автоматически. Сервер сохраняет
+            результат для конкретного языка и версии текста, поэтому после
+            правки читатель получит новый перевод.
+          </p>
+          <p
+            data-en="I deploy the services on a virtual server with Docker Compose. Nginx handles HTTPS and proxies WebSocket connections to the application."
+          >
+            Сервисы я развернул на виртуальном сервере с помощью Docker Compose.
+            Nginx принимает HTTPS-запросы и передаёт WebSocket-соединения
+            приложению.
+          </p>
+          <ul class="case-tech-list">
+            <li>Node.js 22</li>
+            <li>TypeScript</li>
+            <li>Fastify 5</li>
+            <li>PostgreSQL 17</li>
+            <li>PostgREST</li>
+            <li>WebSocket</li>
+            <li>Python</li>
+            <li>Docker Compose</li>
+            <li>Nginx</li>
+          </ul>
+        </div>
+      </section>
+      <section class="case-section" id="admin">
+        <div class="case-section-heading">
+          <p class="case-section-index">05 / Admin</p>
+          <h2 data-en="Admin panel">Панель управления</h2>
+        </div>
+        <div class="case-overview-copy">
+          <p
+            data-en="In a separate panel, administrators configure game worlds, look up players and alliances, review reports and manage plans. Each account keeps a history of plan changes."
+          >
+            В отдельной панели администратор настраивает игровые миры, находит
+            игроков и альянсы, разбирает жалобы и управляет тарифами. Изменения
+            тарифа сохраняются в истории аккаунта.
+          </p>
+          <p
+            data-en="I added passkeys as a second factor using WebAuthn. The audit log shows who changed settings and when."
+          >
+            Для входа я добавил второй фактор с ключом доступа через WebAuthn.
+            Журнал действий помогает восстановить, кто и когда менял настройки.
+          </p>
+          <ul class="case-tech-list">
+            <li>React 19</li>
+            <li>TypeScript</li>
+            <li>Vite</li>
+            <li>WebAuthn</li>
+          </ul>
+        </div>
+      </section>
+      <nav class="case-project-nav">
+        <a class="case-nav-link" href="portfolio.html" data-en="← All projects"
+          >← Все проекты</a
+        ><a class="case-nav-link case-nav-next" href="Snapty.html"
+          ><span class="case-next-label" data-en="Another project"
+            >Другой проект</span
+          >Snapty →</a
+        >
+      </nav>
+    </main>
+    <dialog class="amh-view" aria-labelledby="amh-caption">
+      <div>
+        <button class="amh-close" title="Закрыть" data-label="Close" autofocus>
+          ×</button
+        ><img alt="" />
+        <div class="amh-controls">
+          <button title="Предыдущий кадр" data-label="Previous screenshot">
+            ←</button
+          ><span id="amh-caption" aria-live="polite"></span
+          ><button title="Следующий кадр" data-label="Next screenshot">
+            →
+          </button>
+        </div>
+      </div>
+    </dialog>
+    {% include footer.html %}
+    <script src="/assets/scripts.js?v={{ site.time | date: '%s' }}"></script>
+    <script src="/assets/amhelper.js?v={{ site.time | date: '%s' }}"></script>
+  </body>
+</html>

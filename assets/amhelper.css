@@ -1,0 +1,343 @@
+/* Shared Web preview on the portfolio card and project page. */
+.amh-feature {
+  background: linear-gradient(112deg, var(--panel), var(--ghost));
+}
+.amh-cover {
+  display: grid;
+  place-items: center;
+  min-width: 0;
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+.amh-art {
+  width: 88%;
+  aspect-ratio: 1.55;
+  display: block;
+  position: relative;
+  transition: transform 0.35s ease;
+}
+.amh-art img {
+  height: auto;
+  position: absolute;
+  box-shadow: 0 12px 30px -8px #08053977;
+  outline: 1px solid #ffffff47;
+}
+.amh-art img:first-child {
+  width: 90%;
+  left: 0;
+  top: 0;
+  border-radius: 4% / 6%;
+}
+.amh-art img + img {
+  width: 23%;
+  right: 0;
+  bottom: 0;
+  border-radius: 13% / 6%;
+  border: 3px solid #17152d;
+}
+.amh-cover:before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: repeating-radial-gradient(
+    ellipse at 91% 15%,
+    transparent 0 15px,
+    #9483ed4d 16px,
+    transparent 17px 23px
+  );
+  mask-image: linear-gradient(105deg, transparent 14%, black);
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .amh-cover:hover .amh-art {
+    transform: translateY(-4px);
+  }
+}
+.amh .case-hero {
+  grid-template-columns: minmax(0, 0.84fr) minmax(0, 1.16fr);
+  gap: 5%;
+  border: 0;
+  padding-bottom: 48px;
+}
+.amh .case-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.amh .case-eyebrow img {
+  border-radius: 11px;
+}
+.amh .amh-cover {
+  width: 100%;
+  aspect-ratio: 1.36;
+  cursor: zoom-in;
+  border-radius: 24px;
+  background: radial-gradient(
+    ellipse at 80% 6%,
+    #7263db 0%,
+    #332776 45%,
+    #17133e 100%
+  );
+}
+.amh-links {
+  display: flex;
+  gap: 12px clamp(18px, 4vw, 48px);
+  flex-wrap: wrap;
+  border-block: 1px solid var(--edges);
+  padding: 22px 0;
+  font-weight: 700;
+  font-size: 0.92rem;
+}
+.amh-links a:hover {
+  color: var(--blue);
+}
+.amh-options {
+  display: grid;
+  gap: 5px;
+  margin-top: 30px;
+}
+.amh-options button {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 12px 14px;
+  text-align: left;
+  border-radius: 10px;
+  font-size: 0.91rem;
+  font-weight: 650;
+  color: var(--muted);
+}
+.amh-options [aria-pressed="true"] {
+  background: var(--panel);
+  color: var(--blue);
+}
+.amh-options button:hover {
+  color: var(--blue);
+}
+.amh-options [aria-pressed="true"]:after {
+  content: "→";
+  margin-left: auto;
+}
+.amh-slides figure {
+  margin: 0;
+}
+.amh-slides button {
+  display: grid;
+  place-items: center;
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1.58;
+  border-radius: 18px;
+  background: var(--ghost);
+  cursor: zoom-in;
+  overflow: hidden;
+  border: 1px solid var(--edges);
+}
+.amh-slides img {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.amh-slides [data-screen="site"] button {
+  background: #0b0b23;
+}
+.amh-slides button span {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  background: #141536da;
+  color: white;
+  border: 1px solid #ffffff42;
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  font-size: 21px;
+}
+.amh-slides figcaption {
+  display: flex;
+  align-items: baseline;
+  gap: 16px;
+  margin-top: 16px;
+  color: var(--muted);
+  font-size: 0.92rem;
+  line-height: 1.55;
+}
+.amh-slides b {
+  font-size: 0.78rem;
+  white-space: nowrap;
+  color: var(--blue);
+}
+.amh-example {
+  background: linear-gradient(125deg, var(--panel), var(--ghost));
+  padding: clamp(22px, 4vw, 56px);
+  margin-top: 42px;
+  border-radius: 22px;
+  border: 0;
+}
+.amh-time {
+  display: flex;
+  align-items: center;
+  margin: 24px 0;
+  gap: 16px;
+}
+.amh-time div {
+  display: grid;
+  gap: 3px;
+}
+.amh-time div:last-child {
+  text-align: right;
+}
+.amh-time b {
+  font:
+    700 clamp(20px, 3vw, 34px) Title,
+    Arial,
+    sans-serif;
+  letter-spacing: -0.04em;
+}
+.amh-time span {
+  font-size: 13px;
+  color: var(--muted);
+}
+.amh-time > span {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex: 1;
+  justify-content: center;
+  color: var(--blue);
+  font-weight: bold;
+  white-space: nowrap;
+}
+.amh-time > span:before,
+.amh-time > span:after {
+  content: "";
+  height: 1px;
+  flex: 1;
+  background: var(--line);
+}
+.amh-view {
+  background: transparent;
+  color: white;
+  padding: 0;
+  border: 0;
+  max-width: 96vw;
+  max-height: 97dvh;
+  overflow: visible;
+}
+.amh-view::backdrop {
+  background: #030510ef;
+}
+html:has(.amh-view[open]) {
+  overflow: hidden;
+}
+.amh-view > div {
+  display: grid;
+  justify-items: center;
+  gap: 9px;
+}
+.amh-view img {
+  max-width: 96vw;
+  max-height: calc(96dvh - 112px);
+  border-radius: 10px;
+  touch-action: pan-y pinch-zoom;
+}
+.amh-controls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 14px;
+  text-align: center;
+}
+.amh-view button {
+  border: 1px solid #ffffff44;
+  background: #ffffff14;
+  border-radius: 50%;
+  font-size: 22px;
+  width: 44px;
+  height: 44px;
+  flex: none;
+}
+.amh-view button:hover {
+  background: #ffffff33;
+}
+.amh-close {
+  justify-self: end;
+}
+@media (max-width: 950px) {
+  .amh .case-hero {
+    grid-template-columns: 1fr 1fr;
+  }
+  .amh .case-summary {
+    font-size: 1rem;
+  }
+  .amh .case-actions {
+    margin-top: 22px;
+  }
+  .amh .case-action {
+    padding: 0 12px;
+    font-size: 13px;
+  }
+}
+@media (max-width: 760px) {
+  .amh-feature .amh-cover {
+    padding: 8px 0 26px;
+  }
+  .amh .case-hero {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 30px;
+    padding-bottom: 30px;
+  }
+  .amh .case-title {
+    font-size: min(12vw, 68px);
+  }
+  .amh-links {
+    font-size: 14px;
+    gap: 14px 20px;
+  }
+  .amh .case-actions {
+    display: flex;
+  }
+  .amh .case-action {
+    flex: auto;
+  }
+  .amh-options {
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 20px;
+  }
+  .amh-options button {
+    font-size: 0.82rem;
+    padding: 10px 9px;
+    border: 1px solid var(--edges);
+  }
+  .amh-options [aria-pressed="true"]:after {
+    display: none;
+  }
+  .amh-time {
+    gap: 6px;
+  }
+  .amh-time span {
+    font-size: 11px;
+  }
+  .amh-time > span {
+    gap: 4px;
+  }
+  .amh-slides button {
+    border-radius: 12px;
+  }
+  .amh-slides figcaption {
+    font-size: 0.84rem;
+    gap: 10px;
+  }
+  .amh-example {
+    margin-top: 30px;
+  }
+  .amh-example p,
+  .amh .case-overview-copy p {
+    font-size: 1rem;
+  }
+}
