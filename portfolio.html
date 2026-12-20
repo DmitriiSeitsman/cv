@@ -9,7 +9,7 @@
     <title>Портфолио — Дмитрий Сейцман</title>
     <meta
       name="description"
-      content="Портфолио iOS- и веб-разработчика Dmitrii Seitsman: приложения на Swift/SwiftUI, включая Snapty (App Store), и веб-проекты на React/TypeScript и Next.js, включая XOgame и сайт snapty.pro."
+      content="Портфолио iOS- и веб-разработчика Dmitrii Seitsman: приложения на Swift/SwiftUI, включая Snapty и AMHelper, веб-проекты на React и серверная разработка на Node.js."
     />
     <meta
       name="keywords"
@@ -42,7 +42,7 @@
     />
     <meta
       property="og:description"
-      content="Проекты iOS-разработки на Swift (Snapty, MovieQuiz, ImageFeed, Tracker, TravelSchedule, ShoppingList, FakeNFT) и веб-разработки на React/TypeScript и Next.js (XOgame, snapty.pro)."
+      content="Проекты iOS-разработки на Swift (AMHelper, Snapty, MovieQuiz, ImageFeed, Tracker, TravelSchedule, ShoppingList, FakeNFT) и веб-разработки на React/TypeScript и Next.js (AMHelper, XOgame, snapty.pro)."
     />
     <meta
       property="og:image"
@@ -65,7 +65,7 @@
     />
     <meta
       name="twitter:description"
-      content="iOS developer portfolio with Swift/SwiftUI/UIKit projects and web projects built with React, TypeScript, and Next.js."
+      content="AMHelper, Snapty and other projects by Dmitrii Seitsman. SwiftUI, React, TypeScript and Node.js."
     />
     <meta
       name="twitter:image"
@@ -104,6 +104,10 @@
     <link
       rel="stylesheet"
       href="/assets/style.css?v={{ site.time | date: '%s' }}"
+    />
+    <link
+      rel="stylesheet"
+      href="/assets/amhelper.css?v={{ site.time | date: '%s' }}"
     />
   </head>
 
@@ -198,6 +202,62 @@
                 data-en-src="images/snapty_03_en.webp"
                 alt=""
                 loading="eager" /></span
+          ></a>
+        </article>
+        <article
+          class="project-card portfolio-featured amh-feature"
+          data-platform="ios web"
+        >
+          <div class="project-content">
+            <span class="project-kind">Web · iOS · Backend</span>
+            <h2><a href="AMHelper.html">AMHelper</a></h2>
+            <p
+              class="desc"
+              data-en="A coordination platform for Travian alliances. Players request reinforcements, check travel times and coordinate in a multilingual chat."
+            >
+              Платформа для альянсов Travian. Игроки запрашивают подкрепление,
+              рассчитывают время в пути и договариваются в чате с переводом
+              сообщений.
+            </p>
+            <ul class="project-tags">
+              <li>React</li>
+              <li>SwiftUI</li>
+              <li>Fastify</li>
+              <li>PostgreSQL</li>
+            </ul>
+            <div class="project-actions">
+              <a
+                class="project-detail-link"
+                href="AMHelper.html"
+                data-en="View project"
+                >О проекте</a
+              >
+              <a
+                class="project-external-link"
+                href="https://amhelper.pro/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >amhelper.pro ↗</a
+              >
+            </div>
+          </div>
+          <a class="amh-cover" href="AMHelper.html" aria-label="AMHelper"
+            ><span class="amh-art"
+              ><img
+                src="/images/amhelper/alliance_ru.webp"
+                data-ru-src="/images/amhelper/alliance_ru.webp"
+                data-en-src="/images/amhelper/alliance_en.webp"
+                width="1547"
+                height="978"
+                alt=""
+                loading="lazy" /><img
+                src="/images/amhelper/mobile_ru.webp"
+                data-ru-src="/images/amhelper/mobile_ru.webp"
+                data-en-src="/images/amhelper/mobile_en.webp"
+                width="780"
+                height="1688"
+                alt=""
+                loading="lazy" /></span
           ></a>
         </article>
         <div class="web-pair" data-platform="web">
@@ -640,7 +700,8 @@
           );
           document.querySelectorAll("[data-platform]").forEach((item) => {
             item.hidden =
-              platform !== "all" && item.dataset.platform !== platform;
+              platform !== "all" &&
+              !item.dataset.platform.split(" ").includes(platform);
           });
         }),
       );
