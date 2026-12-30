@@ -9,7 +9,7 @@
     <title>Портфолио — Дмитрий Сейцман</title>
     <meta
       name="description"
-      content="Портфолио iOS- и веб-разработчика Dmitrii Seitsman: приложения на Swift/SwiftUI, включая Snapty и AMHelper, веб-проекты на React и серверная разработка на Node.js."
+      content="Портфолио iOS- и веб-разработчика Dmitrii Seitsman: приложения на Swift/SwiftUI, включая Snapty и AMHelper, сайт jder.ru на Next.js и серверная разработка на Node.js."
     />
     <meta
       name="keywords"
@@ -42,7 +42,7 @@
     />
     <meta
       property="og:description"
-      content="Проекты iOS-разработки на Swift (AMHelper, Snapty, MovieQuiz, ImageFeed, Tracker, TravelSchedule, ShoppingList, FakeNFT) и веб-разработки на React/TypeScript и Next.js (AMHelper, XOgame, snapty.pro)."
+      content="Проекты iOS-разработки на Swift (AMHelper, Snapty, MovieQuiz, ImageFeed, Tracker, TravelSchedule, ShoppingList, FakeNFT) и веб-разработки на React/TypeScript и Next.js (jder.ru, AMHelper, XOgame, snapty.pro)."
     />
     <meta
       property="og:image"
@@ -65,7 +65,7 @@
     />
     <meta
       name="twitter:description"
-      content="AMHelper, Snapty and other projects by Dmitrii Seitsman. SwiftUI, React, TypeScript and Node.js."
+      content="AMHelper, Snapty, jder.ru and other projects by Dmitrii Seitsman. SwiftUI, React, TypeScript and Node.js."
     />
     <meta
       name="twitter:image"
@@ -108,6 +108,10 @@
     <link
       rel="stylesheet"
       href="/assets/amhelper.css?v={{ site.time | date: '%s' }}"
+    />
+    <link
+      rel="stylesheet"
+      href="/assets/jder.css?v={{ site.time | date: '%s' }}"
     />
   </head>
 
@@ -256,6 +260,58 @@
                 data-en-src="/images/amhelper/mobile_en.webp"
                 width="780"
                 height="1688"
+                alt=""
+                loading="lazy" /></span
+          ></a>
+        </article>
+        <article
+          class="project-card portfolio-featured jder-feature"
+          data-platform="web"
+        >
+          <div class="project-content">
+            <span class="project-kind" data-en="Web · Saint Petersburg"
+              >Web · Санкт-Петербург</span
+            >
+            <h2>
+              <a href="JDER.html" data-en="Women’s Movement"
+                >Женское движение</a
+              >
+            </h2>
+            <p
+              class="desc"
+              data-en="A regional website for United Russia’s Women’s Movement. Editors publish news, manage events and collect applications from a single admin panel."
+            >
+              Региональный сайт Женского движения «Единой России». В одной
+              админ-панели редакция публикует новости, ведёт календарь событий и
+              принимает заявки.
+            </p>
+            <ul class="project-tags" aria-label="Технологии">
+              <li>Next.js</li>
+              <li>Node.js</li>
+              <li>PostgreSQL</li>
+              <li>Postal</li>
+            </ul>
+            <div class="project-actions">
+              <a
+                class="project-detail-link"
+                href="JDER.html"
+                data-en="View project"
+                >О проекте</a
+              ><a
+                href="https://jder.ru/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-external-link"
+                >jder.ru ↗</a
+              >
+            </div>
+          </div>
+          <a class="jder-stage" href="JDER.html" aria-label="jder.ru"
+            ><span class="jder-window"
+              ><img
+                src="/images/jder/home.webp"
+                width="1536"
+                height="880"
                 alt=""
                 loading="lazy" /></span
           ></a>
