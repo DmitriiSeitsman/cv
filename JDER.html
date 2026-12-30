@@ -1,0 +1,238 @@
+---
+---
+
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Женское движение · jder.ru — Дмитрий Сейцман</title>
+    <meta
+      name="description"
+      content="Сайт Женского движения «Единой России» в Санкт-Петербурге. Разработка на Next.js и Node.js, админ-панель, PostgreSQL и собственный почтовый сервер Postal."
+    />
+    <meta name="theme-color" content="#fcfcfd" />
+    <script src="/assets/theme-init.js?v={{ site.time | date: '%s' }}"></script>
+    <link rel="canonical" href="https://seitsman.com/JDER.html" />
+    <meta property="og:url" content="https://seitsman.com/JDER.html" />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:title"
+      content="Женское движение · jder.ru — Дмитрий Сейцман"
+    />
+    <meta
+      property="og:description"
+      content="Как устроен региональный сайт в Санкт-Петербурге. От импорта новостей из ВКонтакте до обработки заявок и почтовых уведомлений."
+    />
+    <meta
+      property="og:image"
+      content="https://seitsman.com/images/og/jder.jpg"
+    />
+    <meta property="og:image:width" content="1536" />
+    <meta property="og:image:height" content="880" />
+    <meta property="og:image:alt" content="Главная страница сайта jder.ru" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:image"
+      content="https://seitsman.com/images/og/jder.jpg"
+    />
+    <link rel="icon" href="/images/favicon-32.png" />
+    <link rel="apple-touch-icon" href="/images/apple-touch-icon.png" />
+    <link
+      rel="stylesheet"
+      href="/assets/style.css?v={{ site.time | date: '%s' }}"
+    />
+    <link
+      rel="stylesheet"
+      href="/assets/case-study.css?v={{ site.time | date: '%s' }}"
+    />
+    <link
+      rel="stylesheet"
+      href="/assets/jder.css?v={{ site.time | date: '%s' }}"
+    />
+  </head>
+  <body>
+    <main class="case-main jder">
+      <a class="case-back" href="/portfolio.html" data-en="← All projects"
+        >← Все проекты</a
+      >
+      <header class="case-hero">
+        <div class="case-hero-copy">
+          <p class="case-eyebrow" data-en="Web · Saint Petersburg">
+            Web · Санкт-Петербург
+          </p>
+          <h1 class="case-title" data-en="Women’s Movement">
+            Женское движение
+          </h1>
+          <p
+            class="case-summary"
+            data-en="I built the Saint Petersburg website for United Russia’s Women’s Movement. Visitors can explore local initiatives, find events and apply to join. Editors manage the site and review applications in a private admin panel."
+          >
+            Я разработал сайт петербургского отделения Женского движения «Единой
+            России». Здесь можно выбрать направление, найти ближайшее
+            мероприятие и подать заявку на участие. Для редакции я создал
+            закрытую панель управления.
+          </p>
+          <div class="case-actions">
+            <a
+              href="https://jder.ru/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="case-action case-action-primary"
+              data-en="Visit jder.ru ↗"
+              >Открыть jder.ru ↗</a
+            >
+            <a
+              class="case-action case-action-secondary"
+              href="#stack"
+              data-en="Technology stack"
+              >Стек технологий</a
+            >
+          </div>
+        </div>
+        <div class="jder-preview">
+          <div class="jder-stage">
+            <button class="case-shot jder-window" type="button">
+              <img
+                src="/images/jder/home.webp"
+                width="1536"
+                height="880"
+                alt="jder.ru"
+              />
+            </button>
+            <button class="case-shot jder-phone" type="button">
+              <img
+                src="/images/jder/mobile.webp"
+                width="780"
+                height="1208"
+                alt="jder.ru"
+              />
+            </button>
+          </div>
+          <p
+            data-en="Homepage on desktop and mobile. Select either screenshot to enlarge it."
+          >
+            Главная на компьютере и телефоне. Нажмите на снимок, чтобы
+            увеличить.
+          </p>
+        </div>
+      </header>
+      <section class="case-section" id="stack">
+        <div class="case-section-heading">
+          <p class="case-section-index" data-en="01 / Architecture">
+            01 / Архитектура
+          </p>
+          <h2 data-en="Technology stack">Стек технологий</h2>
+        </div>
+        <div class="case-overview-copy">
+          <p
+            data-en="Next.js renders the public pages on the server. I built the interface with React and TypeScript. On phones, the homepage places the photograph below the introduction so the text remains easy to read."
+          >
+            Публичные страницы формируются на сервере с помощью Next.js.
+            Интерфейс я написал на React и TypeScript. На телефоне фотография на
+            главной смещается под вводный текст, чтобы заголовок и кнопка
+            оставались читаемыми.
+          </p>
+          <p
+            data-en="The Node.js backend handles editorial access, publications and applications. I separated the public site and the admin panel into two services. The public site reads published content from PostgreSQL, while the editorial service handles changes."
+          >
+            Бэкенд на Node.js управляет доступом, публикациями и заявками. Я
+            разделил публичный сайт и админ-панель на два сервиса. Сайт читает
+            опубликованные материалы из PostgreSQL, а изменения вносит сервис
+            редакции.
+          </p>
+          <dl class="case-facts">
+            <div class="case-fact">
+              <dt data-en="Frontend">Интерфейс</dt>
+              <dd>Next.js 16<br />React 19<br />TypeScript</dd>
+            </div>
+            <div class="case-fact">
+              <dt data-en="Backend">Бэкенд</dt>
+              <dd>Node.js 24<br />PostgreSQL 16</dd>
+            </div>
+            <div class="case-fact">
+              <dt data-en="Infrastructure">Инфраструктура</dt>
+              <dd>Docker Compose<br />Nginx<br />Postal</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+      <section class="case-section">
+        <div class="case-section-heading">
+          <p class="case-section-index" data-en="02 / Publishing">
+            02 / Редакция
+          </p>
+          <h2 data-en="Admin panel">Админ-панель</h2>
+        </div>
+        <div class="case-overview-copy">
+          <p
+            data-en="Editors can create news stories, add photos and update the events calendar without editing code. A VK integration brings posts and photos from the community page into the editor as drafts. It checks for duplicates on import."
+          >
+            Редакторы сами публикуют новости, добавляют фотографии и ведут
+            календарь событий. Чтобы не переносить материалы вручную, я
+            подключил импорт из ВКонтакте. Запись сообщества вместе с
+            фотографиями можно открыть как черновик, отредактировать и
+            опубликовать. При повторном импорте система проверяет, есть ли уже
+            такая запись.
+          </p>
+          <p
+            data-en="For events, organizers can build a form, share it by link or QR code and grant colleagues access to the responses. Each editor sees their own forms separately from those shared with them. Responses can be exported to Excel."
+          >
+            Для мероприятий я добавил конструктор форм. Организатор выбирает
+            поля, получает ссылку и QR-код, а затем открывает коллегам доступ к
+            ответам. Свои формы и формы коллег собраны в отдельных списках.
+            Ответы можно выгрузить в Excel.
+          </p>
+          <ul class="case-tech-list">
+            <li>VK Callback API</li>
+            <li>Sharp</li>
+            <li>QR Code</li>
+            <li>XLSX</li>
+          </ul>
+        </div>
+      </section>
+      <section class="case-section">
+        <div class="case-section-heading">
+          <p class="case-section-index" data-en="03 / Applications">
+            03 / Заявки
+          </p>
+          <h2 data-en="Mail server">Почтовый сервер</h2>
+        </div>
+        <div class="case-overview-copy">
+          <p
+            data-en="I set up a self-hosted Postal mail server for outgoing notifications. When someone applies to join, the backend saves the application in PostgreSQL before it queues the email."
+          >
+            Для уведомлений я настроил собственный почтовый сервер Postal. Когда
+            посетитель отправляет заявку на участие, бэкенд сначала сохраняет её
+            в PostgreSQL и только потом ставит письмо в очередь на отправку.
+          </p>
+          <p
+            data-en="If the mail service is temporarily unavailable, the application is already visible in the admin panel. A background task retries delivery, and the editor can see when Postal accepts the message."
+          >
+            Если почтовый сервис временно недоступен, редактор уже видит заявку
+            в админ-панели. Фоновая задача повторяет попытку отправки, а в
+            карточке заявки появляется отметка, когда Postal принимает письмо.
+          </p>
+        </div>
+      </section>
+      <nav class="case-project-nav">
+        <a class="case-nav-link" href="/portfolio.html" data-en="← All projects"
+          >← Все проекты</a
+        ><a href="/XOgame.html" class="case-nav-link case-nav-next"
+          ><span class="case-next-label" data-en="Next project"
+            >Следующий проект</span
+          >XOgame →</a
+        >
+      </nav>
+    </main>
+    {% include footer.html %}
+    <script src="/assets/scripts.js?v={{ site.time | date: '%s' }}"></script>
+    <script>
+      window.caseStudyData = {
+        ru: { pageTitle: "Женское движение · jder.ru — Дмитрий Сейцман" },
+        en: { pageTitle: "Women’s Movement · jder.ru — Dmitrii Seitsman" },
+      };
+    </script>
+    <script src="/assets/project-page.js?v={{ site.time | date: '%s' }}"></script>
+  </body>
+</html>
