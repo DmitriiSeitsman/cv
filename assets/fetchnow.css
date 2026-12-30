@@ -1,0 +1,176 @@
+.fn,
+.fn-feature {
+  --fn-hue: #08744b;
+  --fn-fade: #cce9df;
+}
+[data-theme="dark"] :is(.fn, .fn-feature) {
+  --fn-hue: #81ddba;
+  --fn-fade: #163d3a;
+}
+.fn-feature {
+  background: linear-gradient(115deg, var(--ghost) 20%, var(--fn-fade));
+}
+.fn-state {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: var(--fn-hue);
+}
+.fn-state:before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: currentColor;
+  box-shadow: 0 0 0 4px color-mix(in srgb, currentColor 12%, transparent);
+}
+.fn-cover {
+  position: relative;
+  display: grid;
+  place-items: center;
+  isolation: isolate;
+  min-width: 0;
+  overflow: hidden;
+}
+.fn-cover:before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: repeating-radial-gradient(
+    ellipse at 42% 140%,
+    transparent 0 14px,
+    var(--fn-hue) 15px,
+    transparent 16px 21px
+  );
+  opacity: 0.18;
+  mask-image: linear-gradient(130deg, transparent 5%, black);
+}
+.fn-window,
+.fn-phone {
+  display: block;
+  position: relative;
+  overflow: hidden;
+  border-radius: 14px;
+  box-shadow:
+    0 14px 36px -12px #0e324455,
+    0 0 0 1px var(--border);
+}
+.fn-window {
+  width: 88%;
+  background: #f7fbfa;
+}
+.fn-window:before {
+  content: "";
+  display: block;
+  height: 22px;
+  background:
+    radial-gradient(circle at 13px 50%, #83a2a3 2.5px, transparent 3px),
+    radial-gradient(circle at 23px 50%, #a9bcbc 2.5px, transparent 3px),
+    radial-gradient(circle at 33px 50%, #c2d0d0 2.5px, transparent 3px);
+}
+.fn-cover img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.fn .case-hero {
+  grid-template-columns: minmax(0, 0.84fr) minmax(0, 1.16fr);
+  gap: 5%;
+}
+.fn .case-summary {
+  font-size: clamp(16px, 1.32vw, 19px);
+}
+.fn .case-action {
+  padding: 0 14px;
+}
+.fn-note {
+  font-size: 15px;
+  line-height: 1.55;
+  border-left: 3px solid var(--fn-hue);
+  padding-left: 14px;
+  color: var(--ink);
+  margin: 22px 0 0;
+}
+.fn-preview p {
+  font-size: 13px;
+  text-align: center;
+  margin: 15px auto 0;
+  text-wrap: balance;
+}
+.fn-preview .fn-cover {
+  aspect-ratio: 1.42;
+  border-radius: 22px;
+  background: linear-gradient(135deg, var(--ghost), var(--fn-fade));
+}
+.fn-preview button {
+  position: absolute;
+  cursor: zoom-in;
+}
+.fn-preview .fn-window {
+  left: 5%;
+  top: 12%;
+  width: 82%;
+}
+.fn-phone {
+  right: 4%;
+  bottom: 7%;
+  width: 25%;
+  border: 3px solid #142b30;
+  border-radius: 11% / 7%;
+}
+.fn .case-fact dd {
+  line-height: 1.55;
+}
+.fn .case-fact dt {
+  letter-spacing: 0.04em;
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .fn-feature .fn-window,
+  .fn-preview button {
+    transition: transform 0.2s ease;
+  }
+  .fn-feature .fn-cover:hover .fn-window,
+  .fn-preview button:hover {
+    transform: translateY(-3px);
+  }
+}
+@media (max-width: 980px) {
+  .fn .case-hero {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 32px;
+  }
+  .fn-preview {
+    width: min(100%, 660px);
+    margin: auto;
+  }
+  .fn .case-actions {
+    display: flex;
+    margin-top: 22px;
+  }
+}
+@media (max-width: 760px) {
+  .fn-feature .fn-cover {
+    padding: 30px 0;
+  }
+  .fn-window:before {
+    height: 16px;
+  }
+  .fn-phone {
+    border-width: 2px;
+  }
+  .fn-window {
+    border-radius: 8px;
+  }
+  .fn .case-action {
+    font-size: 13px;
+    flex: auto;
+    padding: 0 10px;
+  }
+  .fn .case-title {
+    font-size: clamp(40px, 12vw, 66px);
+  }
+  .fn .case-overview-copy > p {
+    font-size: 1rem;
+  }
+}

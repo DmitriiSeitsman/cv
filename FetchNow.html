@@ -1,0 +1,236 @@
+---
+---
+
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>FetchNow — Дмитрий Сейцман</title>
+    <meta
+      name="description"
+      content="FetchNow — веб-сервис для скачивания видео по публичной ссылке. Как устроены выбор качества, фоновая обработка и выдача файла. Проект на стадии тестирования."
+    />
+    <meta name="theme-color" content="#fcfcfd" />
+    <script src="/assets/theme-init.js?v={{ site.time | date: '%s' }}"></script>
+    <link rel="canonical" href="https://seitsman.com/FetchNow.html" />
+    <meta property="og:url" content="https://seitsman.com/FetchNow.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="FetchNow — Дмитрий Сейцман" />
+    <meta
+      property="og:description"
+      content="Веб-сервис на Astro и FastAPI для скачивания видео по публичной ссылке. Проект тестируется, коммерческий запуск ещё не состоялся."
+    />
+    <meta
+      property="og:image"
+      content="https://seitsman.com/images/og/fetchnow.jpg"
+    />
+    <meta property="og:image:width" content="1190" />
+    <meta property="og:image:height" content="612" />
+    <meta
+      property="og:image:alt"
+      content="Главная страница FetchNow с формой ввода ссылки на видео"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:image"
+      content="https://seitsman.com/images/og/fetchnow.jpg"
+    />
+    <link rel="icon" href="/images/favicon-32.png" />
+    <link rel="apple-touch-icon" href="/images/apple-touch-icon.png" />
+    <link
+      rel="stylesheet"
+      href="/assets/style.css?v={{ site.time | date: '%s' }}"
+    />
+    <link
+      rel="stylesheet"
+      href="/assets/case-study.css?v={{ site.time | date: '%s' }}"
+    />
+    <link
+      rel="stylesheet"
+      href="/assets/fetchnow.css?v={{ site.time | date: '%s' }}"
+    />
+  </head>
+  <body>
+    <main class="case-main fn">
+      <a class="case-back" href="/portfolio.html" data-en="← All projects"
+        >← Все проекты</a
+      >
+      <header class="case-hero">
+        <div class="case-hero-copy">
+          <p class="case-eyebrow fn-state" data-en="Web · In testing">
+            Web · Тестирование
+          </p>
+          <h1 class="case-title">FetchNow</h1>
+          <p
+            class="case-summary"
+            data-en="I built FetchNow so people can save videos they’re allowed to download for offline viewing. Paste a public link, choose a quality and save the file in your browser. No sign-up or browser extension is required."
+          >
+            Я разработал FetchNow для тех, кто хочет сохранить видео для
+            просмотра без интернета. Достаточно вставить публичную ссылку на
+            ролик, который разрешено скачивать, выбрать качество и сохранить
+            файл в браузере. Регистрация и расширения не нужны.
+          </p>
+          <p
+            class="fn-note"
+            data-en="The service is being tested and has not launched commercially."
+          >
+            Сервис проходит тестирование. Коммерческий запуск ещё не состоялся.
+          </p>
+          <div class="case-actions">
+            <a
+              href="https://fetchnow.online/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="case-action case-action-primary"
+              data-en="Visit fetchnow.online ↗"
+              >Открыть fetchnow.online ↗</a
+            >
+            <a
+              class="case-action case-action-secondary"
+              href="#stack"
+              data-en="Tech stack"
+              >Технологии</a
+            >
+          </div>
+        </div>
+        <div class="fn-preview">
+          <div class="fn-cover">
+            <button class="case-shot fn-window" type="button">
+              <img
+                src="/images/fetchnow/home.webp"
+                width="1190"
+                height="612"
+                alt="FetchNow · Desktop"
+              />
+            </button>
+            <button class="case-shot fn-phone" type="button">
+              <img
+                src="/images/fetchnow/mobile.webp"
+                width="780"
+                height="1196"
+                alt="FetchNow · Mobile"
+              />
+            </button>
+          </div>
+          <p data-en="Select the desktop or mobile screenshot to enlarge it.">
+            Нажмите на снимок главной страницы, чтобы увеличить его.
+          </p>
+        </div>
+      </header>
+      <section class="case-section">
+        <div class="case-section-heading">
+          <p class="case-section-index" data-en="01 / Interface">
+            01 / Интерфейс
+          </p>
+          <h2 data-en="From a link to a file">От ссылки до файла</h2>
+        </div>
+        <div class="case-overview-copy">
+          <p
+            data-en="The homepage has one input field. FetchNow checks the link and looks up the formats available for that particular video. The interface groups them by quality so the viewer can choose a resolution without sorting through a list of codecs."
+          >
+            На главной странице одно поле ввода. FetchNow проверяет ссылку и
+            определяет, в каких форматах доступен конкретный ролик. Интерфейс
+            группирует варианты по качеству, чтобы пользователь мог выбрать
+            разрешение, не разбираясь в кодеках.
+          </p>
+          <p
+            data-en="While the file is being prepared, the page shows its progress. If you refresh the same tab, the browser can recover the active job and show its latest status. You don’t have to paste the link again."
+          >
+            Пока файл готовится, на странице виден прогресс. Если обновить
+            вкладку, браузер может восстановить активную задачу и показать её
+            текущее состояние. Вставлять ссылку заново не придётся.
+          </p>
+        </div>
+      </section>
+      <section class="case-section">
+        <div class="case-section-heading">
+          <p class="case-section-index" data-en="02 / Media processing">
+            02 / Обработка
+          </p>
+          <h2 data-en="Video and audio in one file">
+            Видео и звук в одном файле
+          </h2>
+        </div>
+        <div class="case-overview-copy">
+          <p
+            data-en="Some platforms serve high-resolution video and audio as separate streams. Saving the video stream alone would give you a silent clip. For compatible formats, I added a processing step that combines both tracks into a single file."
+          >
+            Некоторые площадки отдают видео высокого разрешения и звук
+            отдельными потоками. Если скачать только видеопоток, ролик получится
+            немым. Для совместимых форматов я добавил сборку обеих дорожек в
+            один файл.
+          </p>
+          <p
+            data-en="FFmpeg copies the original streams into a single container without re-encoding them. This preserves the quality of the selected tracks. Before making the file available, the worker uses ffprobe to check that it contains both video and audio."
+          >
+            FFmpeg переносит исходные дорожки в общий контейнер без
+            перекодирования. Так сохраняется качество выбранных потоков. Перед
+            выдачей файла фоновый обработчик с помощью ffprobe проверяет, что в
+            нём есть и видео, и звук.
+          </p>
+        </div>
+      </section>
+      <section class="case-section" id="stack">
+        <div class="case-section-heading">
+          <p class="case-section-index" data-en="03 / Architecture">
+            03 / Архитектура
+          </p>
+          <h2 data-en="Technology stack">Стек технологий</h2>
+        </div>
+        <div class="case-overview-copy">
+          <p
+            data-en="I built the interface with Astro and TypeScript. The FastAPI backend validates links and queues jobs in PostgreSQL. A separate Python worker uses yt-dlp to inspect the available formats and fetch the selected media. The browser can check progress without keeping the original request open."
+          >
+            Интерфейс я написал на Astro и TypeScript. Бэкенд на FastAPI
+            проверяет ссылки и ставит задачи в очередь в PostgreSQL. Отдельный
+            обработчик на Python использует yt-dlp для анализа форматов и
+            загрузки выбранного видео. Пока идёт обработка, браузер запрашивает
+            статус задачи и не держит исходный запрос открытым.
+          </p>
+          <p
+            data-en="A dedicated service streams the finished file to the browser. Files are stored temporarily, and the browser receives a short-lived access grant. The storage directory stays private."
+          >
+            Готовый файл передаёт браузеру отдельный сервис. Файлы хранятся
+            временно, а браузер получает доступ на ограниченный срок. Само
+            хранилище закрыто для прямого доступа.
+          </p>
+          <dl class="case-facts">
+            <div class="case-fact">
+              <dt data-en="Frontend">Интерфейс</dt>
+              <dd>Astro<br />TypeScript</dd>
+            </div>
+            <div class="case-fact">
+              <dt data-en="Backend">Бэкенд</dt>
+              <dd>
+                Python · FastAPI<br />PostgreSQL<br />SQLAlchemy · Alembic
+              </dd>
+            </div>
+            <div class="case-fact">
+              <dt data-en="Deployment">Развёртывание</dt>
+              <dd>Docker Compose<br />Nginx</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+      <nav class="case-project-nav">
+        <a class="case-nav-link" href="/portfolio.html" data-en="← All projects"
+          >← Все проекты</a
+        ><a href="/XOgame.html" class="case-nav-link case-nav-next"
+          ><span class="case-next-label" data-en="Next project"
+            >Следующий проект</span
+          >XOgame →</a
+        >
+      </nav>
+    </main>
+    {% include footer.html %}
+    <script src="/assets/scripts.js?v={{ site.time | date: '%s' }}"></script>
+    <script>
+      window.caseStudyData = {
+        ru: { pageTitle: "FetchNow — Дмитрий Сейцман" },
+        en: { pageTitle: "FetchNow — Dmitrii Seitsman" },
+      };
+    </script>
+    <script src="/assets/project-page.js?v={{ site.time | date: '%s' }}"></script>
+  </body>
+</html>
